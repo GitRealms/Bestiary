@@ -1,0 +1,20 @@
+name: Validate bestiary
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-node@v7.2.0
+        with:
+          node-version: 24
+      - run: npm run check
+      - uses: actions/upload-artifact@v7.0.2
+        with:
+          name: gitrealms-bestiary
+          path: packages/*.json

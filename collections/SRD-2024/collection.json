@@ -1,0 +1,11 @@
+{
+  "id": "SRD-2024",
+  "name": "D&D 2024 · SRD 5.2.1",
+  "system": "D&D",
+  "edition": "2024",
+  "version": "0.0.0",
+  "status": "planned",
+  "coverage": { "total": 0, "target": 330 },
+  "sources": ["https://www.dndbeyond.com/srd"],
+  "licenses": ["CC-BY-4.0", "MIT"]
+}

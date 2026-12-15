@@ -1,0 +1,14 @@
+{
+  "name": "@gitrealms/bestiary",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "node --experimental-strip-types tools/build-pack.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "check": "npm test && npm run build"
+  }
+}
