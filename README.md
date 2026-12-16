@@ -8,16 +8,16 @@ Each collection has its own folder, version, coverage and sources. Portraits hav
 
 | Folder                                            | Contents                                                                           | Status  |
 | ------------------------------------------------- | ---------------------------------------------------------------------------------- | ------- |
-| [DND-2014-Starter.json](packages/DND-2014-Starter.json) | Standalone import pack: 30 SRD 5.1 + 2 homebrew creatures, with stats, CR and portraits | Ready |
-| [SRD-2024](collections/SRD-2024/)                 | Planned SRD 5.2.1 collection; coverage currently zero                              | Planned |
+| [DND-2014-Starter.json](packages/DND-2014-Starter.json) | Standalone import pack: 33 SRD 5.1 + 2 homebrew creatures, with bilingual Italian and English names and descriptions, English stat blocks, CR and portraits | Ready |
+| [SRD-2024.json](packages/SRD-2024.json) | All 330 SRD 5.2.1 creatures, bilingual names and descriptions, English stat blocks and 31 original portraits | Ready |
 
 The 2014 starter is **not the full SRD or the 2024 catalog**. Pixie and Bullywug have explicitly marked original homebrew statistics and estimated CR. Stat-block text is in English; names are provided in Italian and English.
 
-![Starter creature portraits](portraits/preview.jpg)
+![Selection of starter creature portraits](portraits/preview.jpg)
 
 ## Use in GitRealms
 
-1. Download [DND-2014-Starter.json](packages/DND-2014-Starter.json) with GitHub’s **Download raw file** button.
+1. Download [SRD-2024.json](packages/SRD-2024.json) or [DND-2014-Starter.json](packages/DND-2014-Starter.json) with GitHub’s **Download raw file** button.
 2. In GitRealms, choose **Bestiary → Load → Import bestiary JSON**.
 3. Use **+ → Creature** to choose a loaded creature or create a custom creature only on the map.
 
@@ -31,18 +31,21 @@ The pack embeds its portraits. After importing, play works offline; Git, Node.js
 collections/
   SRD-2024/
     collection.json
+    creatures.json
     README.md
 portraits/
   manifest.json
   *.webp
 packages/
   DND-2014-Starter.json
+  SRD-2024.json
 tools/
   build-pack.ts
+  import-srd-2024.py
 licenses/
 ```
 
-A ready collection requires `collection.json` and `creatures.json`. Planned collections are skipped by the builder and have explicit zero coverage. Creature IDs stay stable and distinct between editions. A creature references shared art via `portraitId`; the builder embeds the matching image in the exported JSON. Do not copy private campaign information into this repository.
+A ready collection requires `collection.json` and `creatures.json`. Planned collections are skipped by the builder and have explicit zero coverage. Creature IDs stay stable and distinct between editions. A creature can reference shared art via `portraitId`. The builder embeds the matching image in the exported JSON when art is available. Do not copy private campaign information into this repository.
 
 ## Validate and build
 
@@ -52,7 +55,7 @@ With Node.js 24 or newer:
 npm run check
 ```
 
-No dependencies or API keys are needed. The command validates the retained Starter pack and art, then creates one importable JSON for each ready source collection. The standalone Starter pack is preserved without regeneration. GitHub Actions performs the same checks and provides downloadable pack artifacts.
+No dependencies or API keys are needed. The command validates the retained Starter pack and art, then creates one importable JSON for each ready source collection. The standalone Starter pack is preserved without regeneration. GitHub Actions performs the same checks and provides downloadable pack artifacts. See the [2024 collection](collections/SRD-2024/) for instructions on rebuilding the source data.
 
 ## Licenses
 

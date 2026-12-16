@@ -4,17 +4,17 @@ import { readFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import { buildPack, root } from "../tools/build-pack.ts";
 
-test("starter is a portable import with 32 usable entries and distinct source classifications", async () => {
+test("starter is a portable import with 35 usable entries and distinct source classifications", async () => {
   const pack = JSON.parse(
     await readFile(resolve(root, "packages/DND-2014-Starter.json"), "utf8"),
   );
-  assert.equal(pack.entries.length, 32);
-  assert.equal(new Set(pack.entries.map((b: { id: string }) => b.id)).size, 32);
+  assert.equal(pack.entries.length, 35);
+  assert.equal(new Set(pack.entries.map((b: { id: string }) => b.id)).size, 35);
   assert.equal(
     pack.entries.filter(
       (b: { source: string }) => b.source === "SRD 5.1 · CC BY 4.0",
     ).length,
-    30,
+    33,
   );
   assert.equal(
     pack.entries.filter((b: { source: string }) =>
@@ -24,6 +24,7 @@ test("starter is a portable import with 32 usable entries and distinct source cl
   );
   for (const beast of pack.entries) {
     assert.ok(beast.name && beast.cr && beast.ac >= 0 && beast.hp > 0);
+    assert.ok(beast.englishName && beast.description && beast.descriptionIt);
     assert.equal(beast.incomplete, false);
     assert.match(beast.portrait, /^data:image\/webp;base64,/);
     assert.ok(!beast.portraitId);
@@ -35,28 +36,56 @@ test("every portrait has its own documented prompt and a reusable edition-indepe
     await readFile(resolve(root, "portraits/manifest.json"), "utf8"),
   );
   const ids = manifest.portraits.map((entry: { id: string }) => entry.id);
-  assert.equal(ids.length, 32);
-  assert.equal(new Set(ids).size, 32);
+  assert.equal(ids.length, 35);
+  assert.equal(new Set(ids).size, 35);
   for (const entry of manifest.portraits) {
     assert.ok(entry.subject.length > 50);
     assert.equal(entry.file, `portraits/${entry.id}.webp`);
   }
 });
 
-test("each collection has independent coverage; planned collections cannot masquerade as usable packs", async () => {
-  const pack = JSON.parse(
+test("the 2024 package builds all official bilingual creatures and embeds available portraits", async () => {
+  const starter = JSON.parse(
     await readFile(resolve(root, "packages/DND-2014-Starter.json"), "utf8"),
   );
-  assert.equal(pack.collection.id, "DND-2014-Starter");
-  assert.equal(pack.collection.edition, "2014");
-  await assert.rejects(() => buildPack("SRD-2024"), /not ready/);
-  await assert.rejects(() => buildPack("../escape"), /Invalid collection ID/);
-  const planned = JSON.parse(
-    await readFile(
-      resolve(root, "collections/SRD-2024/collection.json"),
-      "utf8",
-    ),
+  const pack = await buildPack("SRD-2024");
+  assert.equal(starter.collection.id, "DND-2014-Starter");
+  assert.equal(starter.collection.edition, "2014");
+  assert.equal(pack.collection.id, "SRD-2024");
+  assert.equal(pack.collection.edition, "2024");
+  assert.equal(pack.entries.length, 330);
+  assert.equal(pack.collection.coverage.total, 330);
+  assert.equal(pack.collection.coverage.target, 330);
+  assert.match(pack.attribution, /System Reference Document 5\.2\.1/);
+
+  const entries = new Map<string, Record<string, unknown>>(
+    pack.entries.map((entry: { id: string }) => [entry.id, entry]),
   );
-  assert.equal(planned.coverage.total, 0);
-  assert.equal(planned.status, "planned");
+  assert.equal(entries.size, 330);
+  for (const [id, entry] of entries) {
+    assert.match(id, /^srd521-[a-z0-9-]+$/);
+    assert.ok(entry.name && entry.englishName && entry.description && entry.descriptionIt);
+    assert.ok(Number.isInteger(entry.ac) && Number.isInteger(entry.hp) && Number(entry.hp) > 0);
+    assert.match(String(entry.cr), /^(?:\d+|1\/[248])$/);
+    assert.equal(entry.source, "SRD 5.2.1 · CC BY 4.0");
+    assert.equal(entry.incomplete, false);
+    assert.equal(entry.portraitId, undefined);
+    if (entry.portrait !== undefined) assert.match(String(entry.portrait), /^data:image\/webp;base64,/);
+  }
+  const illustrated = pack.entries.filter((entry: { portrait?: string }) => entry.portrait);
+  assert.equal(illustrated.length, pack.collection.coverage.illustrated);
+
+  const owlbear = entries.get("srd521-owlbear")!;
+  const starterOwlbear = starter.entries.find((entry: { id: string }) => entry.id === "srd51-owlbear");
+  assert.equal(owlbear.name, "Orsogufo");
+  assert.equal(owlbear.portrait, starterOwlbear.portrait);
+  assert.match(String(owlbear.notes), /Multiattack.*two Rend attacks/);
+  assert.equal(entries.get("srd521-roper")!.name, "Fustigatore");
+  assert.equal(entries.get("srd521-roper")!.hp, 93);
+
+  await assert.rejects(() => buildPack("../escape"), /Invalid collection ID/);
+  const published = JSON.parse(
+    await readFile(resolve(root, "packages/SRD-2024.json"), "utf8"),
+  );
+  assert.deepEqual(published, pack);
 });

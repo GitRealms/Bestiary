@@ -31,7 +31,11 @@ export async function buildPack(collectionId: string) {
     if (!beast.id || ids.has(beast.id))
       throw new Error("Duplicate or missing creature ID");
     ids.add(beast.id);
-    if (!/^[a-z0-9-]+$/.test(beast.portraitId))
+    if (beast.portraitId === undefined) continue;
+    if (
+      typeof beast.portraitId !== "string" ||
+      !/^[a-z0-9-]+$/.test(beast.portraitId)
+    )
       throw new Error("Invalid portrait ID");
     const image = await readFile(
       resolve(root, "portraits", `${beast.portraitId}.webp`),
@@ -68,8 +72,9 @@ if (
       resolve(root, "packages", `${folder.name}.json`),
       JSON.stringify(pack, null, 2) + "\n",
     );
+    const illustrated = pack.entries.filter((entry: { portrait?: string }) => entry.portrait);
     console.log(
-      `Built offline collection ${folder.name}: ${pack.entries.length} creatures with embedded portraits`,
+      `Built offline collection ${folder.name}: ${pack.entries.length} creatures, ${illustrated.length} embedded portraits`,
     );
   }
 }
