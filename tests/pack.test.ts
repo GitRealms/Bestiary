@@ -5,7 +5,9 @@ import { resolve } from "node:path";
 import { buildPack, root } from "../tools/build-pack.ts";
 
 test("starter is a portable import with 32 usable entries and distinct source classifications", async () => {
-  const pack = await buildPack();
+  const pack = JSON.parse(
+    await readFile(resolve(root, "packages/DND-2014-Starter.json"), "utf8"),
+  );
   assert.equal(pack.entries.length, 32);
   assert.equal(new Set(pack.entries.map((b: { id: string }) => b.id)).size, 32);
   assert.equal(
@@ -42,7 +44,9 @@ test("every portrait has its own documented prompt and a reusable edition-indepe
 });
 
 test("each collection has independent coverage; planned collections cannot masquerade as usable packs", async () => {
-  const pack = await buildPack("DND-2014-Starter");
+  const pack = JSON.parse(
+    await readFile(resolve(root, "packages/DND-2014-Starter.json"), "utf8"),
+  );
   assert.equal(pack.collection.id, "DND-2014-Starter");
   assert.equal(pack.collection.edition, "2014");
   await assert.rejects(() => buildPack("SRD-2024"), /not ready/);

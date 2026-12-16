@@ -4,7 +4,7 @@ Archivio di creature e ritratti, separato dal [software GitRealms](https://githu
 
 ## Importazione
 
-Scarica `packages/DND-2014-Starter.json`. In GitRealms scegli **Bestiario → Carica → Importa bestiario JSON**. Il file comprende gli avatar e funziona offline dopo l’importazione: non serve Git né Node.js per usarlo.
+Scarica `packages/DND-2014-Starter.json`. In GitRealms scegli **Bestiario → Carica → Importa bestiario JSON**. **Importa il file in `packages/`, non `collection.json`: quest’ultimo contiene solo metadati.** La cartella sorgente Starter è stata rimossa; il pacchetto completo resta disponibile. Il file comprende gli avatar e funziona offline dopo l’importazione: non serve Git né Node.js per usarlo.
 
 **+ → Creatura** permette di scegliere dal bestiario oppure creare una creatura solo sulla mappa. **Bestiario → Gestisci il bestiario** modifica l’archivio personale nel browser. Esporta il tuo JSON per conservarne un backup. Importare aggiorna le voci con lo stesso ID; non aggiorna le creature già piazzate nelle campagne.
 
@@ -16,9 +16,9 @@ Il catalogo 2024 è il passo successivo: statistiche separate e ritratti esisten
 
 ## Contributi
 
-`collections/` contiene una cartella per collection, ciascuna con metadati, dati sorgente, copertura e fonti. La base attuale è `collections/DND-2014-Starter/`; `collections/SRD-2024/` è esplicitamente ancora da completare. `portraits/` contiene immagini WebP e manifest con identità e prompt. I ritratti non dipendono dall’edizione: un nuovo catalogo può riutilizzare lo stesso `portraitId`. Gli ID delle creature restano stabili e diversi tra edizioni. Non inserire informazioni private delle campagne.
+`collections/` contiene una cartella per collection, ciascuna con metadati, dati sorgente, copertura e fonti. La base 2014 resta disponibile come pacchetto autonomo in `packages/DND-2014-Starter.json`; `collections/SRD-2024/` è esplicitamente ancora da completare. `portraits/` contiene immagini WebP e manifest con identità e prompt. I ritratti non dipendono dall’edizione: un nuovo catalogo può riutilizzare lo stesso `portraitId`. Gli ID delle creature restano stabili e diversi tra edizioni. Non inserire informazioni private delle campagne.
 
-Per controllare e ricostruire il pacchetto, con Node.js 24 o successivo:
+Per verificare il pacchetto Starter conservato e costruire eventuali collection pronte, con Node.js 24 o successivo:
 
 ```sh
 npm run check

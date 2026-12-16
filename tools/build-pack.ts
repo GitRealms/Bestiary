@@ -3,7 +3,7 @@ import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 export const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-export async function buildPack(collectionId = "DND-2014-Starter") {
+export async function buildPack(collectionId: string) {
   if (!/^[A-Za-z0-9_-]+$/.test(collectionId))
     throw new Error("Invalid collection ID");
   const collection = JSON.parse(
