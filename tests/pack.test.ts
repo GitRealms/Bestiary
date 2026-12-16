@@ -45,7 +45,7 @@ test("every portrait has its own documented prompt and a reusable edition-indepe
   }
 });
 
-test("the 2024 package builds all official bilingual creatures and embeds available portraits", async () => {
+test("the 2024 package builds all official bilingual creatures and embeds distinct portraits", async () => {
   const starter = JSON.parse(
     await readFile(resolve(root, "packages/DND-2014-Starter.json"), "utf8"),
   );
@@ -75,6 +75,12 @@ test("the 2024 package builds all official bilingual creatures and embeds availa
   }
   const illustrated = pack.entries.filter((entry: { portrait?: string }) => entry.portrait);
   assert.equal(illustrated.length, pack.collection.coverage.illustrated);
+  assert.equal(illustrated.length, pack.entries.length);
+  assert.equal(
+    new Set(illustrated.map((entry: { portrait: string }) => entry.portrait)).size,
+    illustrated.length,
+    "Each illustrated 2024 creature should have its own portrait",
+  );
 
   const owlbear = entries.get("srd521-owlbear")!;
   const starterOwlbear = starter.entries.find((entry: { id: string }) => entry.id === "srd51-owlbear");

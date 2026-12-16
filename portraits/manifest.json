@@ -416,6 +416,1261 @@
       "id": "adult-copper-dragon",
       "file": "portraits/adult-copper-dragon.webp",
       "subject": "An original interpretation of a adult copper dragon: a powerful mature individual with a dominant stance and sweeping wings. Emphasize warm copper scales and long swept head ridges. It occupies a terraced badlands ravine; use copper and red clay. Compose its readable head and shoulders at a distinct three-quarter angle."
+    },
+    {
+      "id": "ancient-copper-dragon",
+      "file": "portraits/ancient-copper-dragon.webp",
+      "subject": "An ancient copper dragon, colossal and curious, with weathered copper scales mottled with turquoise patina, long swept-back brow ridges, bright amber eyes, and an intelligent, almost amused expression. Show the enormous head, neck and one folded wing from a low three-quarter angle. It perches on a terraced red badlands cliff at late afternoon, with eroded spires and a small trickle of water far below. Copper, warm clay and cool verdigris."
+    },
+    {
+      "id": "couatl",
+      "file": "portraits/couatl.webp",
+      "subject": "A long celestial serpent with iridescent turquoise scales, a gold feather crest, and broad feathered wings in shades of green, azure and ochre. It floats loosely curled above a secluded jungle pool in pale sunrise light, its wise face clear against mist. One serpent."
+    },
+    {
+      "id": "swarm-of-crawling-claws",
+      "file": "portraits/swarm-of-crawling-claws.webp",
+      "subject": "A single swarm of seven sepia skeletal hands scuttling on their fingertips like spiders out of a shadowed catacomb stairway. Show several distinct finger silhouettes and a foremost pointing hand, with ruined chalk stone and cool cellar light. Dry bones, no blood and no visible bodies."
+    },
+    {
+      "id": "cultist-fanatic",
+      "file": "portraits/cultist-fanatic.webp",
+      "subject": "A stern hooded ritual zealot in layered midnight violet wool with a weathered copper sun medallion and a ritual dagger lowered beside a worn book. She stands in a deserted moorland chapel with rain behind the window and soft reflected lantern light. One character, simple original iconography."
+    },
+    {
+      "id": "darkmantle",
+      "file": "portraits/darkmantle.webp",
+      "subject": "A cave-dwelling aberration shaped like a leathery squid and a pointed stalactite, with short webbed tentacles spread around an unsettling central mouth. It hangs upside down over a limestone cavern pool in cool gray light, the tapered body and tentacles distinct against the stone."
+    },
+    {
+      "id": "death-dog",
+      "file": "portraits/death-dog.webp",
+      "subject": "One two-headed lean hunting hound with both heads clearly visible, coarse charcoal fur, irregular russet patches, pale watchful eyes and a wary stalking stance. It stands on a heath at dusk, against cold wind and gray heather."
+    },
+    {
+      "id": "deva",
+      "file": "portraits/deva.webp",
+      "subject": "An androgynous winged celestial with a serene expression, pale gold eyes and large white wings, in an ivory cloak over understated bronze armor. A small ornate mace points down. Pearl clouds and pale open sky over a high terrace, warm sunrise rim light."
+    },
+    {
+      "id": "djinni",
+      "file": "portraits/djinni.webp",
+      "subject": "An airy, muscular genie with sky-blue skin, silver hair in a loose topknot, a teal silk sash and polished brass bracelets. His form tapers into a spiral of wind below the waist over an open mountain pavilion under bright clouds."
+    },
+    {
+      "id": "doppelganger",
+      "file": "portraits/doppelganger.webp",
+      "subject": "A slender featureless humanoid shapeshifter with gray opalescent skin, long fingers, smooth brow and a slight impression of borrowed human features emerging on one side of the face. It stands in a dim stone washroom beside an empty mirror frame, with violet-gray and muted ochre lighting."
+    },
+    {
+      "id": "dragon-turtle",
+      "file": "portraits/dragon-turtle.webp",
+      "subject": "A colossal sea turtle dragon with weathered dark-green shell plates, a broad reptilian head, heavy flippers and tendrils of sea spray curling from its jaws. Show the head and front shell rising out of rolling blue water, distant pale cliffs behind it."
+    },
+    {
+      "id": "dretch",
+      "file": "portraits/dretch.webp",
+      "subject": "A squat, grubby little imp-like demon with a bloated slate-green body, long grasping arms, small eyes and a sullen fanged mouth. It crouches among cracked basalt stones in a windswept gray badland, ash-yellow and dull jade."
+    },
+    {
+      "id": "drider",
+      "file": "portraits/drider.webp",
+      "subject": "A single drider, with the upper torso of a silver-haired dark elf growing naturally from the front of a giant dark spider body. Clearly separate the humanoid torso and several spider legs in a deep cavern with hanging threads and violet mineral reflections. Watchful face and a lowered plain bow."
+    },
+    {
+      "id": "druid",
+      "file": "portraits/druid.webp",
+      "subject": "A middle-aged woodland druid in layered green wool and bark-brown cloth, with graying curls, a plain knotwood staff and a sprig of oak leaves tied to her belt. She faces the viewer in a damp hazel grove lit by irregular sunlight, calm and practical."
+    },
+    {
+      "id": "earth-elemental",
+      "file": "portraits/earth-elemental.webp",
+      "subject": "A towering earth elemental assembled from fissured angular rock, mica, gravel and roots, with two broad boulder arms and a rough face carved by natural fractures. It pushes forward from a gravel wash between sheer sandstone cliffs in bright dry daylight."
+    },
+    {
+      "id": "efreeti",
+      "file": "portraits/efreeti.webp",
+      "subject": "A proud towering genie with deep red skin, trimmed black beard, small dark horns and heavy copper cuffs, rising from an ember spiral. He stands by an open blackstone forge in orange and smoky indigo light, with calm imperious posture."
+    },
+    {
+      "id": "erinyes",
+      "file": "portraits/erinyes.webp",
+      "subject": "A stern winged infernal warrior with ink-black feathered wings, dark red armor and an unadorned bow held lowered. A windswept plateau of gray stone, gold sunset along the edge of her wings, composed chiseled expression."
+    },
+    {
+      "id": "ettercap",
+      "file": "portraits/ettercap.webp",
+      "subject": "A hunched lilac-gray spiderlike biped with spindly joints, long hooked fingers, prominent belly and a masklike arachnid face. Hanging scraps of web and wet branches in a cold woodland gully, clearly visible silhouette."
+    },
+    {
+      "id": "ettin",
+      "file": "portraits/ettin.webp",
+      "subject": "A broad two-headed giant, both weathered heads plainly visible and facing in slightly different directions. Bare broad shoulders, old hide wraps, a rough chopping axe on one shoulder. A sunlit rocky ravine gives a sense of size."
+    },
+    {
+      "id": "fire-elemental",
+      "file": "portraits/fire-elemental.webp",
+      "subject": "An upright living pillar of fire shaped into a face and two arm-like sweeping tongues of flame, with a bright white core, amber edges and tiny sparks. It twists above a cracked black volcanic shelf, no solid armor or objects held."
+    },
+    {
+      "id": "fire-giant",
+      "file": "portraits/fire-giant.webp",
+      "subject": "A tremendous forge giant with rough charcoal skin, copper-red hair and traditional dark iron plate. A broad smith-forged sword stands point-down beside the giant, beneath a high open forge roof. Strong orange daylight reflected from coals, large quiet shapes."
+    },
+    {
+      "id": "flesh-golem",
+      "file": "portraits/flesh-golem.webp",
+      "subject": "A hulking stitched magical construct with mismatched muted skin tones, visible broad fabric sutures and a heavy gray work tunic. Full neck and shoulders, a tired expression, linen curtains and cold daylight in an abandoned workshop. Healed marks only, no blood."
+    },
+    {
+      "id": "frost-giant",
+      "file": "portraits/frost-giant.webp",
+      "subject": "A broad blue-gray skinned giant with ice-white braided hair, pale fur over one shoulder, and an immense long-hafted axe. He pauses on a glacial plain in strong snow light, cold blue, flint and warm off-white fur."
+    },
+    {
+      "id": "shrieker-fungus",
+      "file": "portraits/shrieker-fungus.webp",
+      "subject": "A tall cluster of connected pale tan mushrooms crowned by a single thick trumpet-like cap with a subtly open gill cavity, growing from wet stone beneath roots. Deep slate cave with dim cream-colored light catching the spore dust. No animal eyes."
+    },
+    {
+      "id": "violet-fungus",
+      "file": "portraits/violet-fungus.webp",
+      "subject": "A single deep violet fungus with a rugged central bell cap and waving slender tendrils that curl outward from its stalk. It grows over the rim of a damp limestone pool. Pale reflections on the purple surface and small spores make its distinct silhouette readable."
+    },
+    {
+      "id": "ghast",
+      "file": "portraits/ghast.webp",
+      "subject": "A gaunt undead scavenger with gray-green skin, sharp cheekbones, a long dark tongue and tapering clawed fingers. Bare feet planted on a chalk tomb slab under an open ruined wall, hazy desaturated daylight. No blood or visible wounds."
+    },
+    {
+      "id": "ghost",
+      "file": "portraits/ghost.webp",
+      "subject": "A translucent human spirit in a torn-looking but neatly painted diaphanous shawl, with a clear melancholy face and hands dissolving into blue-white mist. It drifts before a solitary willow at the edge of a moonlit graveyard. One apparition."
+    },
+    {
+      "id": "gibbering-mouther",
+      "file": "portraits/gibbering-mouther.webp",
+      "subject": "A low gelatinous aberration with several small amber eyes and tooth-lined mouths positioned irregularly across its tarnished rose and gray mass. It flows over rough limestone in a cold cave. Otherworldly anatomy with a simple readable outline, no gore."
+    },
+    {
+      "id": "glabrezu",
+      "file": "portraits/glabrezu.webp",
+      "subject": "A bulky four-armed demon, with two enormous claw pincers above and two smaller jointed hands below, a broad houndlike horned face and black-brown plated hide. It stands in a desolate sandstone cut under thin gray light."
+    },
+    {
+      "id": "gladiator",
+      "file": "portraits/gladiator.webp",
+      "subject": "A veteran gladiator with a close-cropped head, simple polished bronze armor and a rounded shield. Focus on her steady expression and confident stance in a sunlit training courtyard with weathered beams and dusty sand."
+    },
+    {
+      "id": "goblin-minion",
+      "file": "portraits/goblin-minion.webp",
+      "subject": "A small green goblinoid lookout with oversized ears and an anxious expression, in a faded yellow scarf and ragged cloth, gripping a crude sling. Decrepit wooden palisade and tall summer weeds, gentle clear light."
+    },
+    {
+      "id": "goblin-boss",
+      "file": "portraits/goblin-boss.webp",
+      "subject": "A short formidable goblinoid chief with a chipped tooth, a wide flat nose and dark watchful eyes, wearing a carmine cloak over patched iron armor and carrying a notched short saber. Waist-up in an orderly timber camp under a cloudy red sunrise."
+    },
+    {
+      "id": "gold-dragon-wyrmling",
+      "file": "portraits/gold-dragon-wyrmling.webp",
+      "subject": "An original interpretation of the gold dragon wyrmling: a compact juvenile with small horns, oversized eyes and a curious lifted head. Emphasize flowing whiskers and overlapping gold scales. It occupies a high mountain lake; use gold, moss and clear sky. Compose its readable head and shoulders at a distinct angle."
+    },
+    {
+      "id": "young-gold-dragon",
+      "file": "portraits/young-gold-dragon.webp",
+      "subject": "An original interpretation of the young gold dragon: a lean adolescent with a watchful profile and half-open wings. Emphasize flowing whiskers and overlapping gold scales. It occupies a high mountain lake; use gold, moss and clear sky. Compose its readable head and shoulders at a distinct angle."
+    },
+    {
+      "id": "adult-gold-dragon",
+      "file": "portraits/adult-gold-dragon.webp",
+      "subject": "An original interpretation of the adult gold dragon: a powerful mature individual with a dominant stance and sweeping wings. Emphasize flowing whiskers and overlapping gold scales. It occupies a high mountain lake; use gold, moss and clear sky. Compose its readable head and shoulders at a distinct angle."
+    },
+    {
+      "id": "ancient-gold-dragon",
+      "file": "portraits/ancient-gold-dragon.webp",
+      "subject": "An original interpretation of the ancient gold dragon: a colossal venerable individual, with time-worn plates, old scars and an immense head and neck filling the portrait. Emphasize flowing whiskers and overlapping gold scales. It occupies a high mountain lake; use gold, moss and clear sky. Compose its readable head and shoulders at a distinct angle."
+    },
+    {
+      "id": "gorgon",
+      "file": "portraits/gorgon.webp",
+      "subject": "An original interpretation of the fantasy creature Gorgon (Large Construct, Unaligned). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a dusty manor hall with filtered window light. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "gray-ooze",
+      "file": "portraits/gray-ooze.webp",
+      "subject": "An original interpretation of the fantasy creature Gray Ooze (Medium Ooze, Unaligned). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a shallow natural cave pool. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "green-dragon-wyrmling",
+      "file": "portraits/green-dragon-wyrmling.webp",
+      "subject": "An original interpretation of the green dragon wyrmling: a compact juvenile with small horns, oversized eyes and a curious lifted head. Emphasize a serrated crest, narrow muzzle and emerald-green scales. It occupies a deep forest overgrown with roots; use emerald and moss. Compose its readable head and shoulders at a distinct angle."
+    },
+    {
+      "id": "young-green-dragon",
+      "file": "portraits/young-green-dragon.webp",
+      "subject": "An original interpretation of the young green dragon: a lean adolescent with a watchful profile and half-open wings. Emphasize a serrated crest, narrow muzzle and emerald-green scales. It occupies a deep forest overgrown with roots; use emerald and moss. Compose its readable head and shoulders at a distinct angle."
+    },
+    {
+      "id": "adult-green-dragon",
+      "file": "portraits/adult-green-dragon.webp",
+      "subject": "An original interpretation of the adult green dragon: a powerful mature individual with a dominant stance and sweeping wings. Emphasize a serrated crest, narrow muzzle and emerald-green scales. It occupies a deep forest overgrown with roots; use emerald and moss. Compose its readable head and shoulders at a distinct angle."
+    },
+    {
+      "id": "ancient-green-dragon",
+      "file": "portraits/ancient-green-dragon.webp",
+      "subject": "An original interpretation of the ancient green dragon: a colossal venerable individual, with time-worn plates, old scars and an immense head and neck filling the portrait. Emphasize a serrated crest, narrow muzzle and emerald-green scales. It occupies a deep forest overgrown with roots; use emerald and moss. Compose its readable head and shoulders at a distinct angle."
+    },
+    {
+      "id": "green-hag",
+      "file": "portraits/green-hag.webp",
+      "subject": "An original interpretation of the fantasy creature Green Hag (Medium Fey, Neutral Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in an ancient woodland meadow at dusk. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "grick",
+      "file": "portraits/grick.webp",
+      "subject": "An original interpretation of the fantasy creature Grick (Medium Aberration, Unaligned). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a flooded ruin in cold mineral light. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "griffon",
+      "file": "portraits/griffon.webp",
+      "subject": "An original interpretation of the fantasy creature Griffon (Large Monstrosity, Unaligned). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a rocky clearing with understated foreground textures. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "grimlock",
+      "file": "portraits/grimlock.webp",
+      "subject": "An original interpretation of the fantasy creature Grimlock (Medium Aberration, Neutral Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a dark chalk cave with isolated reflections. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "guardian-naga",
+      "file": "portraits/guardian-naga.webp",
+      "subject": "An original interpretation of the fantasy creature Guardian Naga (Large Celestial, Lawful Good). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a sunlit high terrace with an open sky. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "guard-captain",
+      "file": "portraits/guard-captain.webp",
+      "subject": "An original interpretation of the fantasy creature Guard Captain (Medium or Small Humanoid, Neutral). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a weathered stone courtyard in diffused daylight. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "half-dragon",
+      "file": "portraits/half-dragon.webp",
+      "subject": "An original interpretation of the fantasy creature Half-Dragon (Medium Dragon, Neutral). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in its species-appropriate lair with sparse natural light. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "hell-hound",
+      "file": "portraits/hell-hound.webp",
+      "subject": "An original interpretation of the fantasy creature Hell Hound (Medium Fiend, Lawful Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in an eroded basalt spur against an ash-gray sky. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "hezrou",
+      "file": "portraits/hezrou.webp",
+      "subject": "An original interpretation of the fantasy creature Hezrou (Large Fiend (Demon), Chaotic Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in an eroded basalt spur against an ash-gray sky. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "hill-giant",
+      "file": "portraits/hill-giant.webp",
+      "subject": "An original interpretation of the fantasy creature Hill Giant (Huge Giant, Chaotic Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in an upland valley giving a sense of scale. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "hippogriff",
+      "file": "portraits/hippogriff.webp",
+      "subject": "An original interpretation of the fantasy creature Hippogriff (Large Monstrosity, Unaligned). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a species-appropriate natural setting. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "hobgoblin-captain",
+      "file": "portraits/hobgoblin-captain.webp",
+      "subject": "An original interpretation of the fantasy creature Hobgoblin Captain (Medium Fey (Goblinoid), Lawful Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in an ancient woodland meadow at dusk. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "homunculus",
+      "file": "portraits/homunculus.webp",
+      "subject": "An original interpretation of the fantasy creature Homunculus (Tiny Construct, Neutral). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a dusty manor hall with filtered window light. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "horned-devil",
+      "file": "portraits/horned-devil.webp",
+      "subject": "An original interpretation of the fantasy creature Horned Devil (Large Fiend (Devil), Lawful Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a blackened sandstone gorge with subtle ember light. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "hydra",
+      "file": "portraits/hydra.webp",
+      "subject": "An original interpretation of the fantasy creature Hydra (Huge Monstrosity, Unaligned). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a rocky clearing with understated foreground textures. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "ice-devil",
+      "file": "portraits/ice-devil.webp",
+      "subject": "An original interpretation of the fantasy creature Ice Devil (Large Fiend (Devil), Lawful Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a blackened sandstone gorge with subtle ember light. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "imp",
+      "file": "portraits/imp.webp",
+      "subject": "An original interpretation of the fantasy creature Imp (Tiny Fiend (Devil), Lawful Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a windswept volcanic plain. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "incubus",
+      "file": "portraits/incubus.webp",
+      "subject": "An original interpretation of the fantasy creature Incubus (Medium Fiend, Neutral Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a blackened sandstone gorge with subtle ember light. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "invisible-stalker",
+      "file": "portraits/invisible-stalker.webp",
+      "subject": "An original interpretation of the fantasy creature Invisible Stalker (Large Elemental, Neutral). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in an exposed ridge under dramatic natural lighting. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "iron-golem",
+      "file": "portraits/iron-golem.webp",
+      "subject": "An original interpretation of the fantasy creature Iron Golem (Large Construct, Unaligned). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a ruined artisan's workshop. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "knight",
+      "file": "portraits/knight.webp",
+      "subject": "An original interpretation of the fantasy creature Knight (Medium or Small Humanoid, Neutral). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a rough country road under a changing sky. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "kraken",
+      "file": "portraits/kraken.webp",
+      "subject": "An original interpretation of the fantasy creature Kraken (Gargantuan Monstrosity (Titan), Chaotic Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a species-appropriate natural setting. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "lamia",
+      "file": "portraits/lamia.webp",
+      "subject": "An original interpretation of the fantasy creature Lamia (Large Fiend, Chaotic Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in an eroded basalt spur against an ash-gray sky. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "lemure",
+      "file": "portraits/lemure.webp",
+      "subject": "An original interpretation of the fantasy creature Lemure (Medium Fiend (Devil), Lawful Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a windswept volcanic plain. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "lich",
+      "file": "portraits/lich.webp",
+      "subject": "An original interpretation of the fantasy creature Lich (Medium Undead (Wizard), Neutral Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a deserted woodland road in mist. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "mage",
+      "file": "portraits/mage.webp",
+      "subject": "An original interpretation of the fantasy creature Mage (Medium or Small Humanoid (Wizard), Neutral). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a timber hall seen in soft side light. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "archmage",
+      "file": "portraits/archmage.webp",
+      "subject": "An original interpretation of the fantasy creature Archmage (Medium or Small Humanoid (Wizard), Neutral). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a weathered stone courtyard in diffused daylight. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "magmin",
+      "file": "portraits/magmin.webp",
+      "subject": "An original interpretation of the fantasy creature Magmin (Small Elemental, Chaotic Neutral). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in an exposed ridge under dramatic natural lighting. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "manticore",
+      "file": "portraits/manticore.webp",
+      "subject": "An original interpretation of the fantasy creature Manticore (Large Monstrosity, Lawful Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a rocky clearing with understated foreground textures. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "marilith",
+      "file": "portraits/marilith.webp",
+      "subject": "An original interpretation of the fantasy creature Marilith (Large Fiend (Demon), Chaotic Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a blackened sandstone gorge with subtle ember light. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "medusa",
+      "file": "portraits/medusa.webp",
+      "subject": "An original interpretation of the fantasy creature Medusa (Medium Monstrosity, Lawful Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a species-appropriate natural setting. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "dust-mephit",
+      "file": "portraits/dust-mephit.webp",
+      "subject": "An original interpretation of the fantasy creature Dust Mephit (Small Elemental, Neutral Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in an exposed ridge under dramatic natural lighting. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "ice-mephit",
+      "file": "portraits/ice-mephit.webp",
+      "subject": "An original interpretation of the fantasy creature Ice Mephit (Small Elemental, Neutral Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in an exposed ridge under dramatic natural lighting. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "magma-mephit",
+      "file": "portraits/magma-mephit.webp",
+      "subject": "An original interpretation of the fantasy creature Magma Mephit (Small Elemental, Neutral Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in an exposed ridge under dramatic natural lighting. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "steam-mephit",
+      "file": "portraits/steam-mephit.webp",
+      "subject": "An original interpretation of the fantasy creature Steam Mephit (Small Elemental, Neutral Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a place shaped by the creature's own element. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "merfolk-skirmisher",
+      "file": "portraits/merfolk-skirmisher.webp",
+      "subject": "An original interpretation of the fantasy creature Merfolk Skirmisher (Medium Elemental, Neutral). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in an exposed ridge under dramatic natural lighting. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "merrow",
+      "file": "portraits/merrow.webp",
+      "subject": "An original interpretation of the fantasy creature Merrow (Large Monstrosity, Chaotic Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a rocky clearing with understated foreground textures. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "minotaur-of-baphomet",
+      "file": "portraits/minotaur-of-baphomet.webp",
+      "subject": "An original interpretation of the fantasy creature Minotaur of Baphomet (Large Monstrosity, Chaotic Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a species-appropriate natural setting. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "mummy",
+      "file": "portraits/mummy.webp",
+      "subject": "An original interpretation of the fantasy creature Mummy (Medium or Small Undead, Lawful Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a crumbling marble crypt in thin natural light. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "mummy-lord",
+      "file": "portraits/mummy-lord.webp",
+      "subject": "An original interpretation of the fantasy creature Mummy Lord (Medium or Small Undead (Cleric), Lawful Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a crumbling marble crypt in thin natural light. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "nalfeshnee",
+      "file": "portraits/nalfeshnee.webp",
+      "subject": "An original interpretation of the fantasy creature Nalfeshnee (Large Fiend (Demon), Chaotic Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in an eroded basalt spur against an ash-gray sky. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "night-hag",
+      "file": "portraits/night-hag.webp",
+      "subject": "An original interpretation of the fantasy creature Night Hag (Medium Fiend, Neutral Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in an eroded basalt spur against an ash-gray sky. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "nightmare",
+      "file": "portraits/nightmare.webp",
+      "subject": "An original interpretation of the fantasy creature Nightmare (Large Fiend, Neutral Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in an eroded basalt spur against an ash-gray sky. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "noble",
+      "file": "portraits/noble.webp",
+      "subject": "An original interpretation of the fantasy creature Noble (Medium or Small Humanoid, Neutral). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a timber hall seen in soft side light. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "ochre-jelly",
+      "file": "portraits/ochre-jelly.webp",
+      "subject": "An original interpretation of the fantasy creature Ochre Jelly (Large Ooze, Unaligned). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a shallow natural cave pool. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "oni",
+      "file": "portraits/oni.webp",
+      "subject": "An original interpretation of the fantasy creature Oni (Large Fiend, Lawful Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a windswept volcanic plain. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "otyugh",
+      "file": "portraits/otyugh.webp",
+      "subject": "An original interpretation of the fantasy creature Otyugh (Large Aberration, Neutral). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a flooded ruin in cold mineral light. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "pegasus",
+      "file": "portraits/pegasus.webp",
+      "subject": "An original interpretation of the fantasy creature Pegasus (Large Celestial, Chaotic Good). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a sunlit high terrace with an open sky. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "phase-spider",
+      "file": "portraits/phase-spider.webp",
+      "subject": "An original interpretation of the fantasy creature Phase Spider (Large Monstrosity, Unaligned). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a species-appropriate natural setting. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "pirate",
+      "file": "portraits/pirate.webp",
+      "subject": "An original interpretation of the fantasy creature Pirate (Medium or Small Humanoid, Neutral). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a rough country road under a changing sky. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "pirate-captain",
+      "file": "portraits/pirate-captain.webp",
+      "subject": "An original interpretation of the fantasy creature Pirate Captain (Medium or Small Humanoid, Neutral). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a weathered stone courtyard in diffused daylight. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "pit-fiend",
+      "file": "portraits/pit-fiend.webp",
+      "subject": "An original interpretation of the fantasy creature Pit Fiend (Large Fiend (Devil), Lawful Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in an eroded basalt spur against an ash-gray sky. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "planetar",
+      "file": "portraits/planetar.webp",
+      "subject": "An original interpretation of the fantasy creature Planetar (Large Celestial (Angel), Lawful Good). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a luminous garden of white stone and grass. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "priest-acolyte",
+      "file": "portraits/priest-acolyte.webp",
+      "subject": "An original interpretation of the fantasy creature Priest Acolyte (Medium or Small Humanoid (Cleric), Neutral). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a rough country road under a changing sky. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "priest",
+      "file": "portraits/priest.webp",
+      "subject": "An original interpretation of the fantasy creature Priest (Medium or Small Humanoid (Cleric), Neutral). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a rooftop overlooking distant hills. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "pseudodragon",
+      "file": "portraits/pseudodragon.webp",
+      "subject": "An original interpretation of the fantasy creature Pseudodragon (Tiny Dragon, Neutral Good). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in its species-appropriate lair with sparse natural light. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "purple-worm",
+      "file": "portraits/purple-worm.webp",
+      "subject": "An original interpretation of the fantasy creature Purple Worm (Gargantuan Monstrosity, Unaligned). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in an overgrown ruined enclosure under natural light. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "quasit",
+      "file": "portraits/quasit.webp",
+      "subject": "An original interpretation of the fantasy creature Quasit (Tiny Fiend (Demon), Chaotic Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in an eroded basalt spur against an ash-gray sky. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "rakshasa",
+      "file": "portraits/rakshasa.webp",
+      "subject": "An original interpretation of the fantasy creature Rakshasa (Medium Fiend, Lawful Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a windswept volcanic plain. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "red-dragon-wyrmling",
+      "file": "portraits/red-dragon-wyrmling.webp",
+      "subject": "An original interpretation of the red dragon wyrmling: a compact juvenile with small horns, oversized eyes and a curious lifted head. Emphasize heavy horns and layered scarlet scales. It occupies a basalt slope above a volcanic valley; use scarlet, charcoal and warm haze. Compose its readable head and shoulders at a distinct angle."
+    },
+    {
+      "id": "young-red-dragon",
+      "file": "portraits/young-red-dragon.webp",
+      "subject": "An original interpretation of the young red dragon: a lean adolescent with a watchful profile and half-open wings. Emphasize heavy horns and layered scarlet scales. It occupies a basalt slope above a volcanic valley; use scarlet, charcoal and warm haze. Compose its readable head and shoulders at a distinct angle."
+    },
+    {
+      "id": "adult-red-dragon",
+      "file": "portraits/adult-red-dragon.webp",
+      "subject": "An original interpretation of the adult red dragon: a powerful mature individual with a dominant stance and sweeping wings. Emphasize heavy horns and layered scarlet scales. It occupies a basalt slope above a volcanic valley; use scarlet, charcoal and warm haze. Compose its readable head and shoulders at a distinct angle."
+    },
+    {
+      "id": "ancient-red-dragon",
+      "file": "portraits/ancient-red-dragon.webp",
+      "subject": "An original interpretation of the ancient red dragon: a colossal venerable individual, with time-worn plates, old scars and an immense head and neck filling the portrait. Emphasize heavy horns and layered scarlet scales. It occupies a basalt slope above a volcanic valley; use scarlet, charcoal and warm haze. Compose its readable head and shoulders at a distinct angle."
+    },
+    {
+      "id": "remorhaz",
+      "file": "portraits/remorhaz.webp",
+      "subject": "An original interpretation of the fantasy creature Remorhaz (Huge Monstrosity, Unaligned). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in an overgrown ruined enclosure under natural light. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "roc",
+      "file": "portraits/roc.webp",
+      "subject": "An original interpretation of the fantasy creature Roc (Gargantuan Monstrosity, Unaligned). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a species-appropriate natural setting. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "roper",
+      "file": "portraits/roper.webp",
+      "subject": "An original interpretation of the fantasy creature Roper (Large Aberration, Neutral Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a flooded ruin in cold mineral light. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "rust-monster",
+      "file": "portraits/rust-monster.webp",
+      "subject": "An original interpretation of the fantasy creature Rust Monster (Medium Monstrosity, Unaligned). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a rocky clearing with understated foreground textures. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "sahuagin-warrior",
+      "file": "portraits/sahuagin-warrior.webp",
+      "subject": "An original interpretation of the fantasy creature Sahuagin Warrior (Medium Fiend, Lawful Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in an eroded basalt spur against an ash-gray sky. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "salamander",
+      "file": "portraits/salamander.webp",
+      "subject": "An original interpretation of the fantasy creature Salamander (Large Elemental, Neutral Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in an exposed ridge under dramatic natural lighting. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "scout",
+      "file": "portraits/scout.webp",
+      "subject": "An original interpretation of the fantasy creature Scout (Medium or Small Humanoid, Neutral). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a timber hall seen in soft side light. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "sea-hag",
+      "file": "portraits/sea-hag.webp",
+      "subject": "An original interpretation of the fantasy creature Sea Hag (Medium Fey, Chaotic Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a mossy riverbank in fog. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "shambling-mound",
+      "file": "portraits/shambling-mound.webp",
+      "subject": "An original interpretation of the fantasy creature Shambling Mound (Large Plant, Unaligned). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a stone garden overtaken by vines. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "shield-guardian",
+      "file": "portraits/shield-guardian.webp",
+      "subject": "An original interpretation of the fantasy creature Shield Guardian (Large Construct, Unaligned). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in an abandoned vault lit by cold daylight. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "silver-dragon-wyrmling",
+      "file": "portraits/silver-dragon-wyrmling.webp",
+      "subject": "An original interpretation of the silver dragon wyrmling: a compact juvenile with small horns, oversized eyes and a curious lifted head. Emphasize a tall finlike crest and cool metallic silver scales. It occupies a cloudy alpine summit; use silver, ice blue and graphite. Compose its readable head and shoulders at a distinct angle."
+    },
+    {
+      "id": "young-silver-dragon",
+      "file": "portraits/young-silver-dragon.webp",
+      "subject": "An original interpretation of the young silver dragon: a lean adolescent with a watchful profile and half-open wings. Emphasize a tall finlike crest and cool metallic silver scales. It occupies a cloudy alpine summit; use silver, ice blue and graphite. Compose its readable head and shoulders at a distinct angle."
+    },
+    {
+      "id": "adult-silver-dragon",
+      "file": "portraits/adult-silver-dragon.webp",
+      "subject": "An original interpretation of the adult silver dragon: a powerful mature individual with a dominant stance and sweeping wings. Emphasize a tall finlike crest and cool metallic silver scales. It occupies a cloudy alpine summit; use silver, ice blue and graphite. Compose its readable head and shoulders at a distinct angle."
+    },
+    {
+      "id": "ancient-silver-dragon",
+      "file": "portraits/ancient-silver-dragon.webp",
+      "subject": "An original interpretation of the ancient silver dragon: a colossal venerable individual, with time-worn plates, old scars and an immense head and neck filling the portrait. Emphasize a tall finlike crest and cool metallic silver scales. It occupies a cloudy alpine summit; use silver, ice blue and graphite. Compose its readable head and shoulders at a distinct angle."
+    },
+    {
+      "id": "warhorse-skeleton",
+      "file": "portraits/warhorse-skeleton.webp",
+      "subject": "An original interpretation of the fantasy creature Warhorse Skeleton (Large Undead, Lawful Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a deserted woodland road in mist. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "minotaur-skeleton",
+      "file": "portraits/minotaur-skeleton.webp",
+      "subject": "An original interpretation of the fantasy creature Minotaur Skeleton (Large Undead, Lawful Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a windblown cemetery under overcast light. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "solar",
+      "file": "portraits/solar.webp",
+      "subject": "An original interpretation of the fantasy creature Solar (Large Celestial (Angel), Lawful Good). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a sunlit high terrace with an open sky. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "sphinx-of-wonder",
+      "file": "portraits/sphinx-of-wonder.webp",
+      "subject": "An original interpretation of the fantasy creature Sphinx of Wonder (Tiny Celestial, Lawful Good). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a luminous garden of white stone and grass. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "sphinx-of-lore",
+      "file": "portraits/sphinx-of-lore.webp",
+      "subject": "An original interpretation of the fantasy creature Sphinx of Lore (Large Celestial, Lawful Neutral). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a sunlit high terrace with an open sky. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "sphinx-of-valor",
+      "file": "portraits/sphinx-of-valor.webp",
+      "subject": "An original interpretation of the fantasy creature Sphinx of Valor (Large Celestial, Lawful Neutral). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a cloudbank under pearly dawn light. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "spirit-naga",
+      "file": "portraits/spirit-naga.webp",
+      "subject": "An original interpretation of the fantasy creature Spirit Naga (Large Fiend, Chaotic Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in an eroded basalt spur against an ash-gray sky. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "sprite",
+      "file": "portraits/sprite.webp",
+      "subject": "An original interpretation of the fantasy creature Sprite (Tiny Fey, Neutral Good). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a hazel glade in dappled sun. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "spy",
+      "file": "portraits/spy.webp",
+      "subject": "An original interpretation of the fantasy creature Spy (Medium or Small Humanoid, Neutral). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a weathered stone courtyard in diffused daylight. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "stone-giant",
+      "file": "portraits/stone-giant.webp",
+      "subject": "An original interpretation of the fantasy creature Stone Giant (Huge Giant, Neutral). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a rocky highland in slanting light. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "stone-golem",
+      "file": "portraits/stone-golem.webp",
+      "subject": "An original interpretation of the fantasy creature Stone Golem (Large Construct, Unaligned). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in an abandoned vault lit by cold daylight. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "storm-giant",
+      "file": "portraits/storm-giant.webp",
+      "subject": "An original interpretation of the fantasy creature Storm Giant (Huge Giant, Chaotic Good). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a rocky highland in slanting light. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "succubus",
+      "file": "portraits/succubus.webp",
+      "subject": "An original interpretation of the fantasy creature Succubus (Medium Fiend, Neutral Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a windswept volcanic plain. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "tarrasque",
+      "file": "portraits/tarrasque.webp",
+      "subject": "An original interpretation of the fantasy creature Tarrasque (Gargantuan Monstrosity (Titan), Unaligned). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a rocky clearing with understated foreground textures. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "tough",
+      "file": "portraits/tough.webp",
+      "subject": "An original interpretation of the fantasy creature Tough (Medium or Small Humanoid, Neutral). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a rooftop overlooking distant hills. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "tough-boss",
+      "file": "portraits/tough-boss.webp",
+      "subject": "An original interpretation of the fantasy creature Tough Boss (Medium or Small Humanoid, Neutral). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a rooftop overlooking distant hills. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "treant",
+      "file": "portraits/treant.webp",
+      "subject": "An original interpretation of the fantasy creature Treant (Huge Plant, Chaotic Good). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a low mossy glade with dappled light. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "troll",
+      "file": "portraits/troll.webp",
+      "subject": "An original interpretation of the fantasy creature Troll (Large Giant, Chaotic Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a cliff overlook with distant hills. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "troll-limb",
+      "file": "portraits/troll-limb.webp",
+      "subject": "A single animated detached troll forearm and clawed hand crawling on its long knuckles across cracked stone. Only the forearm and hand are visible in the entire image. No troll, face, head, torso, legs or other hand. A blunt rounded end of old moss-green hide curls into jagged patches of magical forest-vine regrowth. The limb balances on its knuckles in a dark woodland ruin in shafts of silvery light. Non-graphic fantasy, no blood and no open wound. Clear full outline with the whole forearm visible."
+    },
+    {
+      "id": "unicorn",
+      "file": "portraits/unicorn.webp",
+      "subject": "An original interpretation of the fantasy creature Unicorn (Large Celestial, Lawful Good). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a luminous garden of white stone and grass. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "vampire-familiar",
+      "file": "portraits/vampire-familiar.webp",
+      "subject": "An original interpretation of the fantasy creature Vampire Familiar (Medium or Small Humanoid, Neutral Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a weathered stone courtyard in diffused daylight. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "vampire-spawn",
+      "file": "portraits/vampire-spawn.webp",
+      "subject": "An original interpretation of the fantasy creature Vampire Spawn (Medium or Small Undead, Neutral Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a deserted woodland road in mist. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "vampire",
+      "file": "portraits/vampire.webp",
+      "subject": "An original interpretation of the fantasy creature Vampire (Medium or Small Undead, Lawful Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a deserted woodland road in mist. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "vrock",
+      "file": "portraits/vrock.webp",
+      "subject": "An original interpretation of the fantasy creature Vrock (Large Fiend (Demon), Chaotic Evil). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in an eroded basalt spur against an ash-gray sky. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "warrior-infantry",
+      "file": "portraits/warrior-infantry.webp",
+      "subject": "An original interpretation of the fantasy creature Warrior Infantry (Medium or Small Humanoid, Neutral). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a weathered stone courtyard in diffused daylight. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "warrior-veteran",
+      "file": "portraits/warrior-veteran.webp",
+      "subject": "An original interpretation of the fantasy creature Warrior Veteran (Medium or Small Humanoid, Neutral). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a weathered stone courtyard in diffused daylight. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "water-elemental",
+      "file": "portraits/water-elemental.webp",
+      "subject": "An original interpretation of the fantasy creature Water Elemental (Large Elemental, Neutral). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in an exposed ridge under dramatic natural lighting. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "werebear",
+      "file": "portraits/werebear.webp",
+      "subject": "An original interpretation of the fantasy creature Werebear (Medium or Small Monstrosity (Lycanthrope), Neutral Good). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a rocky clearing with understated foreground textures. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "wereboar",
+      "file": "portraits/wereboar.webp",
+      "subject": "A muscular bipedal wereboar in hybrid form, with wiry dark bristles, a wide boar snout, curved ivory tusks and rough wool wraps. Three-quarter stance in damp green woodland early in the morning. Its humanoid limbs and animal head remain distinct."
+    },
+    {
+      "id": "wererat",
+      "file": "portraits/wererat.webp",
+      "subject": "A wiry bipedal wererat in hybrid form, with dusty brown fur, alert whiskers, round ears and a weathered threadbare waistcoat. It crouches at the lip of an ancient stone culvert under a thin shaft of city light, one tail clearly visible."
+    },
+    {
+      "id": "weretiger",
+      "file": "portraits/weretiger.webp",
+      "subject": "A tall bipedal weretiger in hybrid form, with natural orange and black markings, pale eyes, plain indigo cloth and a watchful poised stance in a bamboo forest at dusk. Distinct from a normal tiger, one individual, humanoid body and tiger face."
+    },
+    {
+      "id": "werewolf",
+      "file": "portraits/werewolf.webp",
+      "subject": "A tall bipedal hybrid werewolf with long gray-brown fur, a wolf muzzle and hunched but humanoid shoulders, with a loose slate-gray cloth at the waist. The full upper body is visible against pale fog in a moonlit conifer forest. One figure, no gore."
+    },
+    {
+      "id": "white-dragon-wyrmling",
+      "file": "portraits/white-dragon-wyrmling.webp",
+      "subject": "A white dragon, a compact juvenile with small horns, oversized eyes and a curious lifted head, with a sharp crest and white frost-worn scales. It is crawling over a low shelf of ice in pale morning light. Silvery white and pale blue, distinct face and silhouette."
+    },
+    {
+      "id": "young-white-dragon",
+      "file": "portraits/young-white-dragon.webp",
+      "subject": "A white dragon, a lean adolescent with a watchful pointed profile and half-open wings, with a sharp crest and white frost-worn scales. It is against a sheltered alpine wall with windblown crystalline snow. Silvery white and pale blue, distinct face and silhouette."
+    },
+    {
+      "id": "adult-white-dragon",
+      "file": "portraits/adult-white-dragon.webp",
+      "subject": "A white dragon, a powerful mature individual with a dominant stance and sweeping wings, with a sharp crest and white frost-worn scales. It is perched along the rim of a blue glacier under a silvery sky. Silvery white and pale blue, distinct face and silhouette."
+    },
+    {
+      "id": "ancient-white-dragon",
+      "file": "portraits/ancient-white-dragon.webp",
+      "subject": "A white dragon, a colossal venerable individual, with time-worn plates, old scars and an immense head and neck filling the portrait, with a sharp crest and white frost-worn scales. It is surrounded by imposing cave ice with pale blue reflecting light. Silvery white and pale blue, distinct face and silhouette."
+    },
+    {
+      "id": "wight",
+      "file": "portraits/wight.webp",
+      "subject": "A lean undead warrior with desiccated skin and a pale gaze in an old iron breastplate and threadbare green cloak, holding a lowered chipped sword along one side. It stands among weathered grave stones in cold daylight, no wounds."
+    },
+    {
+      "id": "will-o-wisp",
+      "file": "portraits/will-o-wisp.webp",
+      "subject": "A hovering mote of moon-blue light with a vivid pale center and a few irregular wisps, subtly illuminating dark reeds along a lonely marsh trail. Clear readable sphere of light with no eyes, no human figure, no lettering. Muted grays and blue-greens."
+    },
+    {
+      "id": "winter-wolf",
+      "file": "portraits/winter-wolf.webp",
+      "subject": "An enormous snow-white wolf with coarse silver-gray guard hairs and glacial blue eyes. Condensed breath catches the cold light as it turns its head on an icy pine trail at dusk. One wolf, use background conifers for scale."
+    },
+    {
+      "id": "wraith",
+      "file": "portraits/wraith.webp",
+      "subject": "A floating spectral figure made of charcoal shadow and gray torn folds, with two pinprick eyes and long hands dissolving into smoke. It drifts above cracked limestone at the edge of a dry abandoned crypt under the faintest cool light."
+    },
+    {
+      "id": "wyvern",
+      "file": "portraits/wyvern.webp",
+      "subject": "A wind-scoured two-legged wyvern, with two broad leathery wings serving as forelimbs and a long tapered scorpionlike stinger, set above a rough mountain crag in slanting light. Slate and ochre scales, recognizable wide silhouette."
+    },
+    {
+      "id": "xorn",
+      "file": "portraits/xorn.webp",
+      "subject": "One squat rocky xorn with three splayed legs, three muscular arms, three widely separated gemstone eyes, and a circular toothed mouth on top of its body. It stands among pale quartz outcrops in a salt cavern. The irregular radial silhouette is clearly visible."
+    },
+    {
+      "id": "ogre-zombie",
+      "file": "portraits/ogre-zombie.webp",
+      "subject": "A massive reanimated ogre with dull eyes, washed-out ochre skin, plain patched hide wraps and a heavy tree-branch club. Slumped pose over a chilly mountain trail, with a broad recognizable ogre brow and limbs. No blood or visible wounds."
+    },
+    {
+      "id": "allosaurus",
+      "file": "portraits/allosaurus.webp",
+      "subject": "An original interpretation of the bestiary creature Allosaurus (Large Beast (Dinosaur), Unaligned). Show the recognizable anatomy and typical posture of this specific creature in its native habitat in soft light just after dawn. Keep the face and defining shape easy to read at thumbnail size. Use physically plausible animal anatomy for animals, scale cues for giant variants, and a natural three-quarter pose."
+    },
+    {
+      "id": "ankylosaurus",
+      "file": "portraits/ankylosaurus.webp",
+      "subject": "An original interpretation of the bestiary creature Ankylosaurus (Huge Beast (Dinosaur), Unaligned). Show the recognizable anatomy and typical posture of this specific creature in its native habitat in warm late afternoon side light. Keep the face and defining shape easy to read at thumbnail size. Use physically plausible animal anatomy for animals, scale cues for giant variants, and a natural three-quarter pose."
+    },
+    {
+      "id": "ape",
+      "file": "portraits/ape.webp",
+      "subject": "An original interpretation of the bestiary creature Ape (Medium Beast, Unaligned). Show the recognizable anatomy and typical posture of this specific creature in its native habitat in soft light just after dawn. Keep the face and defining shape easy to read at thumbnail size. Use physically plausible animal anatomy for animals, scale cues for giant variants, and a natural three-quarter pose."
+    },
+    {
+      "id": "archelon",
+      "file": "portraits/archelon.webp",
+      "subject": "One immense prehistoric sea turtle with a low olive leathery shell, long powerful front flippers and a strongly hooked beak. It swims at a three-quarter angle over submerged rocks in silver shafts of light, front shell and flippers readable."
+    },
+    {
+      "id": "baboon",
+      "file": "portraits/baboon.webp",
+      "subject": "An original interpretation of the bestiary creature Baboon (Small Beast, Unaligned). Show the recognizable anatomy and typical posture of this specific creature in its native habitat in soft light just after dawn. Keep the face and defining shape easy to read at thumbnail size. Use physically plausible animal anatomy for animals, scale cues for giant variants, and a natural three-quarter pose."
+    },
+    {
+      "id": "badger",
+      "file": "portraits/badger.webp",
+      "subject": "An original interpretation of the bestiary creature Badger (Tiny Beast, Unaligned). Show the recognizable anatomy and typical posture of this specific creature in its native habitat in warm late afternoon side light. Keep the face and defining shape easy to read at thumbnail size. Use physically plausible animal anatomy for animals, scale cues for giant variants, and a natural three-quarter pose."
+    },
+    {
+      "id": "bat",
+      "file": "portraits/bat.webp",
+      "subject": "An original interpretation of the bestiary creature Bat (Tiny Beast, Unaligned). Show the recognizable anatomy and typical posture of this specific creature in its native habitat in slanting natural daylight. Keep the face and defining shape easy to read at thumbnail size. Use physically plausible animal anatomy for animals, scale cues for giant variants, and a natural three-quarter pose."
+    },
+    {
+      "id": "black-bear",
+      "file": "portraits/black-bear.webp",
+      "subject": "An original interpretation of the bestiary creature Black Bear (Medium Beast, Unaligned). Show the recognizable anatomy and typical posture of this specific creature in its native habitat in muted overcast light with soft habitat textures. Keep the face and defining shape easy to read at thumbnail size. Use physically plausible animal anatomy for animals, scale cues for giant variants, and a natural three-quarter pose."
+    },
+    {
+      "id": "blood-hawk",
+      "file": "portraits/blood-hawk.webp",
+      "subject": "One sharp-eyed raptor with slate wings, a rusty red breast and dark hooked beak, lifting off a bare outcrop above a bright windswept valley. Accurate hawk feathers, crisp silhouette, a nonviolent natural scene."
+    },
+    {
+      "id": "boar",
+      "file": "portraits/boar.webp",
+      "subject": "An original interpretation of the bestiary creature Boar (Medium Beast, Unaligned). Show the recognizable anatomy and typical posture of this specific creature in its native habitat in soft light just after dawn. Keep the face and defining shape easy to read at thumbnail size. Use physically plausible animal anatomy for animals, scale cues for giant variants, and a natural three-quarter pose."
+    },
+    {
+      "id": "camel",
+      "file": "portraits/camel.webp",
+      "subject": "An original interpretation of the bestiary creature Camel (Large Beast, Unaligned). Show the recognizable anatomy and typical posture of this specific creature in its native habitat in diffused early morning light. Keep the face and defining shape easy to read at thumbnail size. Use physically plausible animal anatomy for animals, scale cues for giant variants, and a natural three-quarter pose."
+    },
+    {
+      "id": "cat",
+      "file": "portraits/cat.webp",
+      "subject": "An original interpretation of the bestiary creature Cat (Tiny Beast, Unaligned). Show the recognizable anatomy and typical posture of this specific creature in its native habitat in muted overcast light with soft habitat textures. Keep the face and defining shape easy to read at thumbnail size. Use physically plausible animal anatomy for animals, scale cues for giant variants, and a natural three-quarter pose."
+    },
+    {
+      "id": "constrictor-snake",
+      "file": "portraits/constrictor-snake.webp",
+      "subject": "An original interpretation of the bestiary creature Constrictor Snake (Large Beast, Unaligned). Show the recognizable anatomy and typical posture of this specific creature in its native habitat in slanting natural daylight. Keep the face and defining shape easy to read at thumbnail size. Use physically plausible animal anatomy for animals, scale cues for giant variants, and a natural three-quarter pose."
+    },
+    {
+      "id": "crab",
+      "file": "portraits/crab.webp",
+      "subject": "An original interpretation of the bestiary creature Crab (Tiny Beast, Unaligned). Show the recognizable anatomy and typical posture of this specific creature in its native habitat in warm late afternoon side light. Keep the face and defining shape easy to read at thumbnail size. Use physically plausible animal anatomy for animals, scale cues for giant variants, and a natural three-quarter pose."
+    },
+    {
+      "id": "crocodile",
+      "file": "portraits/crocodile.webp",
+      "subject": "An original interpretation of the bestiary creature Crocodile (Large Beast, Unaligned). Show the recognizable anatomy and typical posture of this specific creature in its native habitat in soft light just after dawn. Keep the face and defining shape easy to read at thumbnail size. Use physically plausible animal anatomy for animals, scale cues for giant variants, and a natural three-quarter pose."
+    },
+    {
+      "id": "deer",
+      "file": "portraits/deer.webp",
+      "subject": "An original interpretation of the bestiary creature Deer (Medium Beast, Unaligned). Show the recognizable anatomy and typical posture of this specific creature in its native habitat in slanting natural daylight. Keep the face and defining shape easy to read at thumbnail size. Use physically plausible animal anatomy for animals, scale cues for giant variants, and a natural three-quarter pose."
+    },
+    {
+      "id": "draft-horse",
+      "file": "portraits/draft-horse.webp",
+      "subject": "One powerful bay draft horse with feathered hooves, a heavy muscular chest, and a simple woven halter, standing at the verge of a farm track on a hazy bright morning. Natural anatomy and no other animals."
+    },
+    {
+      "id": "eagle",
+      "file": "portraits/eagle.webp",
+      "subject": "An original interpretation of the bestiary creature Eagle (Small Beast, Unaligned). Show the recognizable anatomy and typical posture of this specific creature in its native habitat in soft light just after dawn. Keep the face and defining shape easy to read at thumbnail size. Use physically plausible animal anatomy for animals, scale cues for giant variants, and a natural three-quarter pose."
+    },
+    {
+      "id": "elephant",
+      "file": "portraits/elephant.webp",
+      "subject": "An original interpretation of the bestiary creature Elephant (Huge Beast, Unaligned). Show the recognizable anatomy and typical posture of this specific creature in its native habitat in soft light just after dawn. Keep the face and defining shape easy to read at thumbnail size. Use physically plausible animal anatomy for animals, scale cues for giant variants, and a natural three-quarter pose."
+    },
+    {
+      "id": "elk",
+      "file": "portraits/elk.webp",
+      "subject": "An original interpretation of the bestiary creature Elk (Large Beast, Unaligned). Show the recognizable anatomy and typical posture of this specific creature in its native habitat in slanting natural daylight. Keep the face and defining shape easy to read at thumbnail size. Use physically plausible animal anatomy for animals, scale cues for giant variants, and a natural three-quarter pose."
+    },
+    {
+      "id": "flying-snake",
+      "file": "portraits/flying-snake.webp",
+      "subject": "One small scaled serpent with two broad featherless wings and jade-green scales mottled with bronze. It flies with wings fully open above a forest creek. Clear serpent anatomy with no legs or arms; delicate dawn light."
+    },
+    {
+      "id": "frog",
+      "file": "portraits/frog.webp",
+      "subject": "An original interpretation of the bestiary creature Frog (Tiny Beast, Unaligned). Show the recognizable anatomy and typical posture of this specific creature in its native habitat in soft light just after dawn. Keep the face and defining shape easy to read at thumbnail size. Use physically plausible animal anatomy for animals, scale cues for giant variants, and a natural three-quarter pose."
+    },
+    {
+      "id": "giant-ape",
+      "file": "portraits/giant-ape.webp",
+      "subject": "An original interpretation of the bestiary creature Giant Ape (Huge Beast, Unaligned). Show the recognizable anatomy and typical posture of this specific creature in its native habitat in diffused early morning light. Keep the face and defining shape easy to read at thumbnail size. Use physically plausible animal anatomy for animals, scale cues for giant variants, and a natural three-quarter pose."
+    },
+    {
+      "id": "giant-badger",
+      "file": "portraits/giant-badger.webp",
+      "subject": "An original interpretation of the bestiary creature Giant Badger (Medium Beast, Unaligned). Show the recognizable anatomy and typical posture of this specific creature in its native habitat in soft light just after dawn. Keep the face and defining shape easy to read at thumbnail size. Use physically plausible animal anatomy for animals, scale cues for giant variants, and a natural three-quarter pose."
+    },
+    {
+      "id": "giant-bat",
+      "file": "portraits/giant-bat.webp",
+      "subject": "An original interpretation of the bestiary creature Giant Bat (Large Beast, Unaligned). Show the recognizable anatomy and typical posture of this specific creature in its native habitat in soft light just after dawn. Keep the face and defining shape easy to read at thumbnail size. Use physically plausible animal anatomy for animals, scale cues for giant variants, and a natural three-quarter pose."
+    },
+    {
+      "id": "giant-boar",
+      "file": "portraits/giant-boar.webp",
+      "subject": "An original interpretation of the bestiary creature Giant Boar (Large Beast, Unaligned). Show the recognizable anatomy and typical posture of this specific creature in its native habitat in warm late afternoon side light. Keep the face and defining shape easy to read at thumbnail size. Use physically plausible animal anatomy for animals, scale cues for giant variants, and a natural three-quarter pose."
+    },
+    {
+      "id": "giant-centipede",
+      "file": "portraits/giant-centipede.webp",
+      "subject": "An original interpretation of the bestiary creature Giant Centipede (Small Beast, Unaligned). Show the recognizable anatomy and typical posture of this specific creature in its native habitat in soft light just after dawn. Keep the face and defining shape easy to read at thumbnail size. Use physically plausible animal anatomy for animals, scale cues for giant variants, and a natural three-quarter pose."
+    },
+    {
+      "id": "giant-constrictor-snake",
+      "file": "portraits/giant-constrictor-snake.webp",
+      "subject": "Portrait of an enormous fantasy constrictor snake with dark jade and pewter scales and pale iridescent markings, half submerged and swimming in a wide river. From a high diagonal view above the water, see its long S-shaped body wrapped around the center pier of a broken stone bridge, visibly thick enough to dwarf the blocks, and its head turning toward the camera. Cool blue dawn with a full-width open river, light fog, strong cool palette. No coiled pose near trees, no ruins other than the bridge, no people."
+    },
+    {
+      "id": "giant-crab",
+      "file": "portraits/giant-crab.webp",
+      "subject": "An original interpretation of the bestiary creature Giant Crab (Medium Beast, Unaligned). Show the recognizable anatomy and typical posture of this specific creature in its native habitat in slanting natural daylight. Keep the face and defining shape easy to read at thumbnail size. Use physically plausible animal anatomy for animals, scale cues for giant variants, and a natural three-quarter pose."
+    },
+    {
+      "id": "giant-crocodile",
+      "file": "portraits/giant-crocodile.webp",
+      "subject": "Portrait of an immense pale gray saltwater crocodile, a prehistoric river predator the length of a small ship. An eye-level underwater side view shows its long closed snout, one scarred golden eye, heavy scales and a huge armored back receding in dark teal water. It glides past a partly sunken wooden canoe and broken oars that establish scale, with rays of cold sunlight reaching down. Side-on profile, no bared teeth, no riverbank, no trees or people."
+    },
+    {
+      "id": "giant-eagle",
+      "file": "portraits/giant-eagle.webp",
+      "subject": "An original interpretation of the bestiary creature Giant Eagle (Large Celestial, Neutral Good). Show the recognizable anatomy and typical posture of this specific creature in its native habitat in warm late afternoon side light. Keep the face and defining shape easy to read at thumbnail size. Use physically plausible animal anatomy for animals, scale cues for giant variants, and a natural three-quarter pose."
+    },
+    {
+      "id": "giant-elk",
+      "file": "portraits/giant-elk.webp",
+      "subject": "A very large bull elk with vast many-tined antlers, black-brown neck, ivory rump and alert eyes. It stands in a sparse fir meadow at misty dawn, using a distant tree line for scale."
+    },
+    {
+      "id": "giant-fire-beetle",
+      "file": "portraits/giant-fire-beetle.webp",
+      "subject": "One oversized glossy charcoal beetle with two amber light-producing spots glowing near the head and a warm glowing patch along its abdomen. It crawls over slate inside a dark fern-lined rock crevice. Clearly separate the six legs and hard shell."
+    },
+    {
+      "id": "giant-frog",
+      "file": "portraits/giant-frog.webp",
+      "subject": "A huge bright-green frog the size of a barrel, perched halfway atop a weathered milestone in a shallow pond in broad spring daylight. Low water-level camera, full animal with bulbous gold eyes, crisp jade and moss colors. The carved stone and little cattails show its scale."
+    },
+    {
+      "id": "giant-goat",
+      "file": "portraits/giant-goat.webp",
+      "subject": "A massive goat with a white and charcoal winter coat and broad curled horns, crossing a narrow stone bridge in an alpine storm. Low upward angle, dramatic cloud, one front hoof larger than scattered fallen masonry."
+    },
+    {
+      "id": "giant-hyena",
+      "file": "portraits/giant-hyena.webp",
+      "subject": "A huge broad-shouldered spotted hyena with a coarse dark mane and thick forelegs crossing an old fortified gate on a dry plain. Side-on view at late dusk, deep auburn and graphite. A collapsed wagon beside it establishes unusual size."
+    },
+    {
+      "id": "giant-lizard",
+      "file": "portraits/giant-lizard.webp",
+      "subject": "A giant blue-gray monitor lizard climbing a rough cliff face, seen from above with one foot filling a sandstone step. A tiny abandoned pack lies on the steps below. Bright dry sandstone and blue, elongated body and long tail both clearly visible."
+    },
+    {
+      "id": "giant-octopus",
+      "file": "portraits/giant-octopus.webp",
+      "subject": "One enormous copper-brown octopus in a wide underwater perspective, wrapping two of its eight arms around the broken mast of a wrecked trading boat. Its central head and spreading arms dominate the turquoise space. Sun shafts above, open water and boat ribs give it scale."
+    },
+    {
+      "id": "giant-owl",
+      "file": "portraits/giant-owl.webp",
+      "subject": "A giant snowy owl making a quiet frontal descent over an alpine roofline at blue dusk, its wide pale wings dwarfing a shingled tower and silver snow below. Large amber eyes and spread primary feathers clearly readable."
+    },
+    {
+      "id": "giant-scorpion",
+      "file": "portraits/giant-scorpion.webp",
+      "subject": "A massive black-red scorpion climbing over collapsed stone arches and a small broken wooden cart at sunset. Seen from above and the side, the two pincers and curved stinger form distinct silhouettes against orange rock, with eight realistic walking legs."
+    },
+    {
+      "id": "giant-seahorse",
+      "file": "portraits/giant-seahorse.webp",
+      "subject": "A tall giant seahorse with bony rings, a long horse-like snout, curled tail and muted coral-orange colors, suspended vertically over a kelp bed in clear seawater. A small boat anchor and kelp fronds provide an uncluttered sense of scale."
+    },
+    {
+      "id": "giant-shark",
+      "file": "portraits/giant-shark.webp",
+      "subject": "An immense broad-bodied prehistoric-looking shark with natural gray skin and a large, heavy conical snout, emerging from deep navy ocean into cold blue light. A tiny wrecked sailboat far beneath its shadow shows its scale. One shark, no prey."
+    },
+    {
+      "id": "giant-toad",
+      "file": "portraits/giant-toad.webp",
+      "subject": "A boulder-sized, rough-skinned tawny toad with an ochre-and-purple spotted back in a flooded courtyard. Side-on foreground pose with a round body and squat powerful legs. A toppled stone bench and half-submerged stone posts show its enormous size. Dull autumn light and water reflections."
+    },
+    {
+      "id": "giant-venomous-snake",
+      "file": "portraits/giant-venomous-snake.webp",
+      "subject": "A massive pale desert viper stretched across the floor of a narrow red sandstone ravine, its enlarged wedge-shaped head lifted and facing back. A narrow stairway dwarfed by its thick body shows its scale. View from high above, bone ivory scales, russet light, single unbroken silhouette."
+    },
+    {
+      "id": "giant-vulture",
+      "file": "portraits/giant-vulture.webp",
+      "subject": "An immense dark vulture soaring in profile beside the worn upper stones of a sunlit desert watchtower. Its outstretched cotton-black wings span a distance larger than the tower and its bare ochre head is clear. Atmospheric scale in the sky and ruined tower below."
+    },
+    {
+      "id": "giant-wasp",
+      "file": "portraits/giant-wasp.webp",
+      "subject": "One scale-oversized amber-and-black wasp with natural segmented anatomy, wings spread diagonally and its blunt front legs reaching for a stone doorway whose size it rivals. Hard sunlight from white limestone, meadow grass far below."
+    },
+    {
+      "id": "giant-weasel",
+      "file": "portraits/giant-weasel.webp",
+      "subject": "A horse-sized long-bodied chocolate-brown weasel with white breast and black feet, springing sideways over the broken rail of a mountain trail bridge. Daylight from a cold gray sky, sharp dynamic side view and the rail provides scale."
+    },
+    {
+      "id": "giant-wolf-spider",
+      "file": "portraits/giant-wolf-spider.webp",
+      "subject": "A massive gray-brown wolf spider running on eight clearly separated legs across an old mossy stone courtyard. The camera looks vertically down, and a tiny iron gate near the spider's legs suggests its size. Rust-brown and moss, realistic dense fine fur, no web."
+    },
+    {
+      "id": "goat",
+      "file": "portraits/goat.webp",
+      "subject": "An ordinary domestic white goat with slender legs and small curved horns, standing on a weathered farm wall in warm sunlight. Eye-level natural portrait of the head, torso and front hooves, olive green grass and soft blue sky."
+    },
+    {
+      "id": "hawk",
+      "file": "portraits/hawk.webp",
+      "subject": "A small chestnut and tawny hawk perched on a gnarly limb in a forest clearing, turning its head toward the viewer. Side portrait, rich rust tone and quiet daylight."
+    },
+    {
+      "id": "hippopotamus",
+      "file": "portraits/hippopotamus.webp",
+      "subject": "One visually distinct original illustration of Hippopotamus (Large Beast, Unaligned), with recognizable anatomy and the behavior and environment appropriate for that species. Show it in its typical terrain under soft overcast daylight. Keep the face or defining shape easy to read at thumbnail size. Use realistic animal anatomy and a natural pose."
+    },
+    {
+      "id": "hunter-shark",
+      "file": "portraits/hunter-shark.webp",
+      "subject": "One large powerful gray shark with an ivory belly and long pectoral fins at a low frontal angle, cruising along the edge of a rocky shelf in open blue ocean. Distinct from a giant shark with a slender body and an open deep-water backdrop."
+    },
+    {
+      "id": "hyena",
+      "file": "portraits/hyena.webp",
+      "subject": "An ordinary spotted hyena with a sandy mottled coat standing in short yellow grass near a clear acacia-lined horizon in dry white midday light. Side front view, full animal and relaxed natural posture."
+    },
+    {
+      "id": "jackal",
+      "file": "portraits/jackal.webp",
+      "subject": "One visually distinct original illustration of Jackal (Small Beast, Unaligned), with recognizable anatomy and the behavior and environment appropriate for that species. Show it in its native habitat seen from low eye level in morning light. Keep the face or defining shape easy to read at thumbnail size. Use realistic animal anatomy and a natural pose."
+    },
+    {
+      "id": "killer-whale",
+      "file": "portraits/killer-whale.webp",
+      "subject": "One black and white orca with a clearly shaped tall dorsal fin and striking natural eye patch, swimming past an underwater cliff in cold transparent blue light. A readable three-quarter view with habitat soft in the background."
+    },
+    {
+      "id": "lion",
+      "file": "portraits/lion.webp",
+      "subject": "One visually distinct original illustration of Lion (Large Beast, Unaligned), with recognizable anatomy and the behavior and environment appropriate for that species. Show it in its native habitat seen from low eye level in morning light. Keep the face or defining shape easy to read at thumbnail size. Use realistic animal anatomy and a natural pose."
+    },
+    {
+      "id": "lizard",
+      "file": "portraits/lizard.webp",
+      "subject": "A small olive-green lizard resting in warm sunlight on a rock next to tiny thyme sprigs and a few grains of sand, shown in a low close-up. Slender legs, natural whiskerless face, muted olive and sunlit beige."
+    },
+    {
+      "id": "mammoth",
+      "file": "portraits/mammoth.webp",
+      "subject": "One visually distinct original illustration of Mammoth (Huge Beast, Unaligned), with recognizable anatomy and the behavior and environment appropriate for that species. Show it in its typical terrain under soft overcast daylight. Keep the face or defining shape easy to read at thumbnail size. Use realistic animal anatomy and a natural pose."
+    },
+    {
+      "id": "mastiff",
+      "file": "portraits/mastiff.webp",
+      "subject": "One visually distinct original illustration of Mastiff (Medium Beast, Unaligned), with recognizable anatomy and the behavior and environment appropriate for that species. Show it in its native habitat at golden hour with a softly painted backdrop. Keep the face or defining shape easy to read at thumbnail size. Use realistic animal anatomy and a natural pose."
+    },
+    {
+      "id": "mule",
+      "file": "portraits/mule.webp",
+      "subject": "One visually distinct original illustration of Mule (Medium Beast, Unaligned), with recognizable anatomy and the behavior and environment appropriate for that species. Show it in its natural habitat at cool dawn. Keep the face or defining shape easy to read at thumbnail size. Use realistic animal anatomy and a natural pose."
+    },
+    {
+      "id": "octopus",
+      "file": "portraits/octopus.webp",
+      "subject": "One small colorful red-orange octopus balancing its arms across scattered seashells in a shallow turquoise tide pool. Close view from above, bright afternoon patterns. Only one octopus and no boats."
+    },
+    {
+      "id": "owl",
+      "file": "portraits/owl.webp",
+      "subject": "A common tawny owl with mottled warm brown plumage perched quietly on a mossy horizontal alder branch, early golden light cutting through a green canopy. Tightly framed side portrait of the face and body."
+    },
+    {
+      "id": "panther",
+      "file": "portraits/panther.webp",
+      "subject": "One visually distinct original illustration of Panther (Medium Beast, Unaligned), with recognizable anatomy and the behavior and environment appropriate for that species. Show it in its native habitat in clear late-afternoon light. Keep the face or defining shape easy to read at thumbnail size. Use realistic animal anatomy and a natural pose."
+    },
+    {
+      "id": "piranha",
+      "file": "portraits/piranha.webp",
+      "subject": "A single ordinary silver piranha with rust-red belly and blunt lower jaw, paused beneath a floating leaf in a shady amber river. Natural fish proportions and clear view of one fish, not a school."
+    },
+    {
+      "id": "plesiosaurus",
+      "file": "portraits/plesiosaurus.webp",
+      "subject": "One visually distinct original illustration of Plesiosaurus (Large Beast (Dinosaur), Unaligned), with recognizable anatomy and the behavior and environment appropriate for that species. Show it in its native habitat in clear late-afternoon light. Keep the face or defining shape easy to read at thumbnail size. Use realistic animal anatomy and a natural pose."
+    },
+    {
+      "id": "polar-bear",
+      "file": "portraits/polar-bear.webp",
+      "subject": "One visually distinct original illustration of Polar Bear (Large Beast, Unaligned), with recognizable anatomy and the behavior and environment appropriate for that species. Show it in its native habitat in clear late-afternoon light. Keep the face or defining shape easy to read at thumbnail size. Use realistic animal anatomy and a natural pose."
+    },
+    {
+      "id": "pony",
+      "file": "portraits/pony.webp",
+      "subject": "One visually distinct original illustration of Pony (Medium Beast, Unaligned), with recognizable anatomy and the behavior and environment appropriate for that species. Show it in its native habitat seen from low eye level in morning light. Keep the face or defining shape easy to read at thumbnail size. Use realistic animal anatomy and a natural pose."
+    },
+    {
+      "id": "pteranodon",
+      "file": "portraits/pteranodon.webp",
+      "subject": "One visually distinct original illustration of Pteranodon (Medium Beast (Dinosaur), Unaligned), with recognizable anatomy and the behavior and environment appropriate for that species. Show it in its native habitat seen from low eye level in morning light. Keep the face or defining shape easy to read at thumbnail size. Use realistic animal anatomy and a natural pose."
+    },
+    {
+      "id": "rat",
+      "file": "portraits/rat.webp",
+      "subject": "One visually distinct original illustration of Rat (Tiny Beast, Unaligned), with recognizable anatomy and the behavior and environment appropriate for that species. Show it in its typical terrain under soft overcast daylight. Keep the face or defining shape easy to read at thumbnail size. Use realistic animal anatomy and a natural pose."
+    },
+    {
+      "id": "raven",
+      "file": "portraits/raven.webp",
+      "subject": "One visually distinct original illustration of Raven (Tiny Beast, Unaligned), with recognizable anatomy and the behavior and environment appropriate for that species. Show it in its natural habitat at cool dawn. Keep the face or defining shape easy to read at thumbnail size. Use realistic animal anatomy and a natural pose."
+    },
+    {
+      "id": "reef-shark",
+      "file": "portraits/reef-shark.webp",
+      "subject": "One small slim reef shark with black-tipped fins and charcoal back, visible in profile above bright cyan and pink coral in clear shallow water. White sand ripples and soft tropical daylight."
+    },
+    {
+      "id": "rhinoceros",
+      "file": "portraits/rhinoceros.webp",
+      "subject": "One visually distinct original illustration of Rhinoceros (Large Beast, Unaligned), with recognizable anatomy and the behavior and environment appropriate for that species. Show it in its typical terrain under soft overcast daylight. Keep the face or defining shape easy to read at thumbnail size. Use realistic animal anatomy and a natural pose."
+    },
+    {
+      "id": "riding-horse",
+      "file": "portraits/riding-horse.webp",
+      "subject": "One lean but sturdy chestnut riding horse with a star on its forehead and a plain travel saddle, standing on an open meadow path. Gentle warm afternoon light, natural anatomy, no rider."
+    },
+    {
+      "id": "saber-toothed-tiger",
+      "file": "portraits/saber-toothed-tiger.webp",
+      "subject": "One visually distinct original illustration of Saber-Toothed Tiger (Large Beast, Unaligned), with recognizable anatomy and the behavior and environment appropriate for that species. Show it in its native habitat seen from low eye level in morning light. Keep the face or defining shape easy to read at thumbnail size. Use realistic animal anatomy and a natural pose."
+    },
+    {
+      "id": "scorpion",
+      "file": "portraits/scorpion.webp",
+      "subject": "A single small sand-colored scorpion held in a descriptive eye-level close-up on a dry rock near loose pebbles. It has two modest pincers, eight accurate legs, and a raised tail. Cool early morning shadows, honey and cream tones."
+    },
+    {
+      "id": "seahorse",
+      "file": "portraits/seahorse.webp",
+      "subject": "A small golden-yellow seahorse with fine dark spots, its tail gently curled around one green reed in a sunlit shallow pool. Tight macro portrait and peaceful shallow water. One seahorse."
+    },
+    {
+      "id": "spider",
+      "file": "portraits/spider.webp",
+      "subject": "One visually distinct original illustration of Spider (Tiny Beast, Unaligned), with recognizable anatomy and the behavior and environment appropriate for that species. Show it in its typical terrain under soft overcast daylight. Keep the face or defining shape easy to read at thumbnail size. Use realistic animal anatomy and a natural pose."
+    },
+    {
+      "id": "swarm-of-bats",
+      "file": "portraits/swarm-of-bats.webp",
+      "subject": "A single cohesive swarm of bats. Show several clearly separated animals of that kind clustered in motion through an appropriate natural habitat. Use overlapping small silhouettes and a wide environmental view, distinct from a portrait of an individual animal."
+    },
+    {
+      "id": "swarm-of-insects",
+      "file": "portraits/swarm-of-insects.webp",
+      "subject": "A single cohesive swarm of insects. Show several clearly separated animals of that kind clustered in motion through an appropriate natural habitat. Use overlapping small silhouettes and a wide environmental view, distinct from a portrait of an individual animal."
+    },
+    {
+      "id": "swarm-of-piranhas",
+      "file": "portraits/swarm-of-piranhas.webp",
+      "subject": "A single cohesive swarm of piranhas. Show several clearly separated animals of that kind clustered in motion through an appropriate natural habitat. Use overlapping small silhouettes and a wide environmental view, distinct from a portrait of an individual animal."
+    },
+    {
+      "id": "swarm-of-rats",
+      "file": "portraits/swarm-of-rats.webp",
+      "subject": "A single cohesive swarm of rats. Show several clearly separated animals of that kind clustered in motion through an appropriate natural habitat. Use overlapping small silhouettes and a wide environmental view, distinct from a portrait of an individual animal."
+    },
+    {
+      "id": "swarm-of-ravens",
+      "file": "portraits/swarm-of-ravens.webp",
+      "subject": "A single cohesive swarm of ravens. Show several clearly separated animals of that kind clustered in motion through an appropriate natural habitat. Use overlapping small silhouettes and a wide environmental view, distinct from a portrait of an individual animal."
+    },
+    {
+      "id": "swarm-of-venomous-snakes",
+      "file": "portraits/swarm-of-venomous-snakes.webp",
+      "subject": "A single cohesive swarm of venomous snakes. Show several clearly separated animals of that kind clustered in motion through an appropriate natural habitat. Use overlapping small silhouettes and a wide environmental view, distinct from a portrait of an individual animal."
+    },
+    {
+      "id": "tiger",
+      "file": "portraits/tiger.webp",
+      "subject": "One visually distinct original illustration of Tiger (Large Beast, Unaligned), with recognizable anatomy and the behavior and environment appropriate for that species. Show it in its native habitat seen from low eye level in morning light. Keep the face or defining shape easy to read at thumbnail size. Use realistic animal anatomy and a natural pose."
+    },
+    {
+      "id": "triceratops",
+      "file": "portraits/triceratops.webp",
+      "subject": "One visually distinct original illustration of Triceratops (Huge Beast (Dinosaur), Unaligned), with recognizable anatomy and the behavior and environment appropriate for that species. Show it in its native habitat seen from low eye level in morning light. Keep the face or defining shape easy to read at thumbnail size. Use realistic animal anatomy and a natural pose."
+    },
+    {
+      "id": "tyrannosaurus-rex",
+      "file": "portraits/tyrannosaurus-rex.webp",
+      "subject": "One visually distinct original illustration of Tyrannosaurus Rex (Huge Beast (Dinosaur), Unaligned), with recognizable anatomy and the behavior and environment appropriate for that species. Show it in its typical terrain under soft overcast daylight. Keep the face or defining shape easy to read at thumbnail size. Use realistic animal anatomy and a natural pose."
+    },
+    {
+      "id": "venomous-snake",
+      "file": "portraits/venomous-snake.webp",
+      "subject": "An ordinary sized dark patterned venomous snake stretched across a low branch in a warm green forest, with a triangular head turned to the side. Close natural portrait, dark leaf canopy and warmer bright patches. One slender snake."
+    },
+    {
+      "id": "vulture",
+      "file": "portraits/vulture.webp",
+      "subject": "A single ordinary griffon vulture with ash and russet feathers perched on a dry tree bough above a bright savannah, side-on eye-level view with one partly open wing. Still pose and golden morning light."
+    },
+    {
+      "id": "warhorse",
+      "file": "portraits/warhorse.webp",
+      "subject": "One large dapple-gray warhorse wearing practical faded navy cloth and a lightweight steel chamfron, with a plain dark riding saddle. It stands alone outside a timber fort in cold clear daylight, with visible horse anatomy and no rider."
+    },
+    {
+      "id": "weasel",
+      "file": "portraits/weasel.webp",
+      "subject": "A small inquisitive white-bellied reddish weasel standing on its hind legs beside grass stems and droplets, watching just past the viewer. Tight low-level bright close-up in a forest clearing. No large objects and no bridge."
     }
   ],
   "license": "MIT"
