@@ -12,7 +12,7 @@ Scarica [SRD-2024.json](packages/SRD-2024.json) o [DND-2014-Starter.json](packag
 
 La base 2014 contiene **35 creature**: 33 SRD 5.1 e 2 homebrew originali (Pixie e Bullywug), tutte con statistiche, GS e ritratto. Nomi e descrizioni in italiano e inglese. Testi delle statistiche in inglese. Non è il bestiario completo. Lupo crudele e Gargoyle sono inclusi oltre alla lista iniziale.
 
-Il catalogo **2024** contiene **330 creature SRD 5.2.1**, con nomi e descrizioni ufficiali in italiano e inglese, statistiche in inglese e 31 ritratti originali riutilizzati. Usa il filtro per collezione nel bestiario per scegliere l’edizione.
+Il catalogo **2024** contiene **330 creature SRD 5.2.1**, con nomi e descrizioni ufficiali in italiano e inglese, statistiche in inglese e ritratti originali. Usa il filtro per collezione nel bestiario per scegliere l’edizione.
 
 ## Contributi
 

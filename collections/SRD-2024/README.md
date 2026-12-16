@@ -1,6 +1,6 @@
 # D&D 2024 · SRD 5.2.1
 
-The [portable package](../../packages/SRD-2024.json) contains all 330 stat blocks in the official Monsters A–Z and Animals sections. Names and short descriptions come from the official Italian and English PDFs. Stat-block text is in English. The first release includes 31 reused original portraits.
+The [portable package](../../packages/SRD-2024.json) contains all 330 stat blocks in the official Monsters A–Z and Animals sections. Names and short descriptions come from the official Italian and English PDFs. Stat-block text is in English. Original portraits are added progressively, starting with the Aboleth and existing compatible artwork.
 
 In GitRealms, choose **Bestiary → Load → Import bestiary JSON** and select `SRD-2024.json`. Use the collection filter to find the 2024 versions. Creature IDs begin with `srd521-` and are distinct from the 2014 starter IDs. Creatures without a portrait show a **No image** placeholder and are available to place on the map.
 

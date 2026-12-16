@@ -176,6 +176,246 @@
       "id": "owlbear",
       "file": "portraits/owlbear.webp",
       "subject": "A powerful bear-like woodland creature with a broad owl face, amber eyes, hooked horn-colored beak, layered tawny feathers merging into coarse umber fur, and thick clawed bear forelegs. Three-quarter view showing its head and both forelegs as it leans out of forest brush. Dappled evening light among tall evergreen trunks and fern fronds."
+    },
+    {
+      "id": "aboleth",
+      "file": "portraits/aboleth.webp",
+      "subject": "An ancient aboleth, a massive aquatic aberration with an elongated armored fishlike body, three luminous amber eyes stacked vertically on its broad face, and four long feeding tentacles curling around the mouth. Mottled slate and olive hide with subtle bioluminescent specks. Three-quarter bust gliding over the broken columns of a flooded cavern, in dark teal water with suspended silt and a thin shaft of pale light. Clear silhouette, with the three eyes and the tentacles immediately readable."
+    },
+    {
+      "id": "air-elemental",
+      "file": "portraits/air-elemental.webp",
+      "subject": "An air elemental formed by a rising translucent vortex, with a stern elongated face sculpted from pale storm clouds, two faint blue eyes, and broad, arm-like streams of wind fading into wisps. It twists above a windswept mountain ridge, lifting a sparse ring of dust and dry leaves. Three-quarter bust, clearly readable silhouette, cold silver and slate-blue palette, with thin dawn light illuminating the edge of the storm."
+    },
+    {
+      "id": "animated-flying-sword",
+      "file": "portraits/animated-flying-sword.webp",
+      "subject": "An enchanted longsword floating diagonally point-down on its own in a ruined armory. One forged blue-steel blade, a worn black leather grip and a weathered brass crossguard, surrounded by sparse curled threads of pale blue magic that suggest purposeful movement. The whole sword fits inside the square, with a clear silhouette against hazy weapon racks and a shaft of cold daylight. No wielder, no other weapons in focus."
+    },
+    {
+      "id": "animated-rug-of-smothering",
+      "file": "portraits/animated-rug-of-smothering.webp",
+      "subject": "An animated smothering rug, a worn rectangular woven carpet of faded crimson, navy and gold thread that rears into a cowl-like curling wave as two heavy corners curl inward toward the viewer. Its folds and fringe suggest a creature springing to life, with no face or eyes. A carpeted landing in a silent manor library, mottled afternoon light filtered through a dusty window. The rugs' weave and fringe are finely painted, and the main silhouette is clearly separate from the soft background."
+    },
+    {
+      "id": "assassin",
+      "file": "portraits/assassin.webp",
+      "subject": "A sharp-eyed human assassin wearing a narrow charcoal hood over short dark hair, a muted wine sash and fitted dark cloth, with one plain dagger held low. Shown at three-quarter waist length, waiting in a rain-wet rooftop passage with weathered slate tiles and the distant amber windows of a medieval city under blue hour light. Restrained original fantasy design, clear silhouette, no matching ornaments or white robes."
+    },
+    {
+      "id": "awakened-shrub",
+      "file": "portraits/awakened-shrub.webp",
+      "subject": "An animated squat hawthorn shrub with small root feet, ochre thorns, red autumn berries and a thoughtful face subtly formed by branching bark. It tiptoes across leaf litter in the amber light at the edge of a birch clearing."
+    },
+    {
+      "id": "awakened-tree",
+      "file": "portraits/awakened-tree.webp",
+      "subject": "An enormous ancient oak with a broad expressive face weathered into its trunk and two heavy arms made of branches. It raises a mass of root feet from dark earth in a fern-filled forest. Cool fog and a break of sun through its green canopy convey its scale."
+    },
+    {
+      "id": "axe-beak",
+      "file": "portraits/axe-beak.webp",
+      "subject": "A long-legged flightless predatory bird with a thick axe-shaped beak, smoky slate feathers and rusty cheek tufts. The huge bird cranes inquisitively toward the viewer in a dry highland meadow. Strong daylight, spare background."
+    },
+    {
+      "id": "azer-sentinel",
+      "file": "portraits/azer-sentinel.webp",
+      "subject": "A dwarf-like forge elemental sentinel with brass-brown metal skin and a beard made of glowing flame, carrying a plain shield and a short hammer. Basalt forge threshold, warm coals and cool smoke, dignified expression and worn bronze equipment."
+    },
+    {
+      "id": "balor",
+      "file": "portraits/balor.webp",
+      "subject": "An immense horned winged demon with charcoal hide and glowing embers along its shoulders, holding a broad lightning-wreathed sword and a curling ember whip. Render a readable three-quarter silhouette in a basalt ravine under a copper sky, no gore."
+    },
+    {
+      "id": "bandit-captain",
+      "file": "portraits/bandit-captain.webp",
+      "subject": "A weathered highway bandit captain with a strong nose, gray-streaked dark hair, battered plum riding coat and a rapier. Waist-up on a pine-covered hillside by an old road marker in misty morning light, flint-gray and wine palette."
+    },
+    {
+      "id": "barbed-devil",
+      "file": "portraits/barbed-devil.webp",
+      "subject": "A gaunt rust-red fiend with long hooked barbs growing from the elbows, shoulders, spine, and a tapering tail. It crouches at the mouth of a basalt crevasse in cold gray ash, warm embers tracing the sharp silhouette."
+    },
+    {
+      "id": "basilisk",
+      "file": "portraits/basilisk.webp",
+      "subject": "An eight-legged, heavy-bodied reptile with rough mottled stone-colored scales, sharp teeth and a pair of intense green eyes. It grips a cracked plinth in an abandoned limestone courtyard, pale daylight and scattered fragments of limestone statues."
+    },
+    {
+      "id": "bearded-devil",
+      "file": "portraits/bearded-devil.webp",
+      "subject": "A lean fiend with a snaky beard of writhing tendrils, swept horns, oxblood skin and a long unadorned glaive. Three-quarter bust against a dim petrified woodland with warm coals and storm-gray air."
+    },
+    {
+      "id": "behir",
+      "file": "portraits/behir.webp",
+      "subject": "A long cobalt-scaled many-legged serpentine cave predator with curved horns and a crocodilian head. It coils across a limestone shelf with many pairs of muscular clawed legs visibly gripping rock, lit by pale violet reflections. The face is distinct from the softly fading body."
+    },
+    {
+      "id": "berserker",
+      "file": "portraits/berserker.webp",
+      "subject": "A broad-shouldered warrior with a cropped dark braid, weathered face, practical hide and wool, holding a rough greataxe. She braces herself on a treeless highland ridge in sleet, warm skin against blue-gray clouds and ochre grass."
+    },
+    {
+      "id": "black-dragon-wyrmling",
+      "file": "portraits/black-dragon-wyrmling.webp",
+      "subject": "An original interpretation of a black dragon wyrmling: a compact juvenile with small horns, oversized eyes and a curious lifted head. Emphasize swept horns, a narrow skull-like face and muddy black scales. It occupies an ancient cypress swamp; use deep charcoal and tarnished olive. Compose its readable head and shoulders at a distinct three-quarter angle."
+    },
+    {
+      "id": "young-black-dragon",
+      "file": "portraits/young-black-dragon.webp",
+      "subject": "An original interpretation of a young black dragon: a lean adolescent with a watchful profile and half-open wings. Emphasize swept horns, a narrow skull-like face and muddy black scales. It occupies an ancient cypress swamp; use deep charcoal and tarnished olive. Compose its readable head and shoulders at a distinct three-quarter angle."
+    },
+    {
+      "id": "adult-black-dragon",
+      "file": "portraits/adult-black-dragon.webp",
+      "subject": "An original interpretation of a adult black dragon: a powerful mature individual with a dominant stance and sweeping wings. Emphasize swept horns, a narrow skull-like face and muddy black scales. It occupies an ancient cypress swamp; use deep charcoal and tarnished olive. Compose its readable head and shoulders at a distinct three-quarter angle."
+    },
+    {
+      "id": "ancient-black-dragon",
+      "file": "portraits/ancient-black-dragon.webp",
+      "subject": "An original interpretation of a ancient black dragon: a colossal venerable individual, with time-worn plates, old scars and an immense head and neck filling the portrait. Emphasize swept horns, a narrow skull-like face and muddy black scales. It occupies an ancient cypress swamp; use deep charcoal and tarnished olive. Compose its readable head and shoulders at a distinct three-quarter angle."
+    },
+    {
+      "id": "black-pudding",
+      "file": "portraits/black-pudding.webp",
+      "subject": "An amorphous mass of glossy pitch-black ooze sliding over a broken flagstone, stretching a few pseudopods toward a large rusted iron key. It has no face. Thin water reflections and pewter highlights reveal its silhouette in the dark cellar."
+    },
+    {
+      "id": "blink-dog",
+      "file": "portraits/blink-dog.webp",
+      "subject": "A tawny wild hound with a foxlike face, upright rounded ears, soft amber eyes and lean legs. Its paws leave faint shimmering afterimages as it steps between roots in a violet dusk forest. One solid dog only."
+    },
+    {
+      "id": "blue-dragon-wyrmling",
+      "file": "portraits/blue-dragon-wyrmling.webp",
+      "subject": "An original interpretation of a blue dragon wyrmling: a compact juvenile with small horns, oversized eyes and a curious lifted head. Emphasize a prominent nose horn, broad ears and cobalt scales. It occupies a windswept desert of pale sandstone; use cobalt and sand-gold. Compose its readable head and shoulders at a distinct three-quarter angle."
+    },
+    {
+      "id": "young-blue-dragon",
+      "file": "portraits/young-blue-dragon.webp",
+      "subject": "An original interpretation of a young blue dragon: a lean adolescent with a watchful profile and half-open wings. Emphasize a prominent nose horn, broad ears and cobalt scales. It occupies a windswept desert of pale sandstone; use cobalt and sand-gold. Compose its readable head and shoulders at a distinct three-quarter angle."
+    },
+    {
+      "id": "adult-blue-dragon",
+      "file": "portraits/adult-blue-dragon.webp",
+      "subject": "An original interpretation of a adult blue dragon: a powerful mature individual with a dominant stance and sweeping wings. Emphasize a prominent nose horn, broad ears and cobalt scales. It occupies a windswept desert of pale sandstone; use cobalt and sand-gold. Compose its readable head and shoulders at a distinct three-quarter angle."
+    },
+    {
+      "id": "ancient-blue-dragon",
+      "file": "portraits/ancient-blue-dragon.webp",
+      "subject": "An original interpretation of a ancient blue dragon: a colossal venerable individual, with time-worn plates, old scars and an immense head and neck filling the portrait. Emphasize a prominent nose horn, broad ears and cobalt scales. It occupies a windswept desert of pale sandstone; use cobalt and sand-gold. Compose its readable head and shoulders at a distinct three-quarter angle."
+    },
+    {
+      "id": "bone-devil",
+      "file": "portraits/bone-devil.webp",
+      "subject": "A tall bone-pale fiend with an elongated skull, jointed bony limbs and a long scorpion stinger. It emerges from the fog among pale basalt spines under moonlight, desaturated ivory and cold steel, no blood."
+    },
+    {
+      "id": "brass-dragon-wyrmling",
+      "file": "portraits/brass-dragon-wyrmling.webp",
+      "subject": "An original interpretation of a brass dragon wyrmling: a compact juvenile with small horns, oversized eyes and a curious lifted head. Emphasize wide cheek plates and warm brass scales. It occupies a sunlit arid gorge; use brassy ochre and baked red sandstone. Compose its readable head and shoulders at a distinct three-quarter angle."
+    },
+    {
+      "id": "young-brass-dragon",
+      "file": "portraits/young-brass-dragon.webp",
+      "subject": "An original interpretation of a young brass dragon: a lean adolescent with a watchful profile and half-open wings. Emphasize wide cheek plates and warm brass scales. It occupies a sunlit arid gorge; use brassy ochre and baked red sandstone. Compose its readable head and shoulders at a distinct three-quarter angle."
+    },
+    {
+      "id": "adult-brass-dragon",
+      "file": "portraits/adult-brass-dragon.webp",
+      "subject": "An original interpretation of a adult brass dragon: a powerful mature individual with a dominant stance and sweeping wings. Emphasize wide cheek plates and warm brass scales. It occupies a sunlit arid gorge; use brassy ochre and baked red sandstone. Compose its readable head and shoulders at a distinct three-quarter angle."
+    },
+    {
+      "id": "ancient-brass-dragon",
+      "file": "portraits/ancient-brass-dragon.webp",
+      "subject": "An original interpretation of a ancient brass dragon: a colossal venerable individual, with time-worn plates, old scars and an immense head and neck filling the portrait. Emphasize wide cheek plates and warm brass scales. It occupies a sunlit arid gorge; use brassy ochre and baked red sandstone. Compose its readable head and shoulders at a distinct three-quarter angle."
+    },
+    {
+      "id": "bronze-dragon-wyrmling",
+      "file": "portraits/bronze-dragon-wyrmling.webp",
+      "subject": "An original interpretation of a bronze dragon wyrmling: a compact juvenile with small horns, oversized eyes and a curious lifted head. Emphasize ridged metallic bronze scales with subtle sea-green patina. It occupies windswept coastal cliffs; use bronze, sea green and slate. Compose its readable head and shoulders at a distinct three-quarter angle."
+    },
+    {
+      "id": "young-bronze-dragon",
+      "file": "portraits/young-bronze-dragon.webp",
+      "subject": "An original interpretation of a young bronze dragon: a lean adolescent with a watchful profile and half-open wings. Emphasize ridged metallic bronze scales with subtle sea-green patina. It occupies windswept coastal cliffs; use bronze, sea green and slate. Compose its readable head and shoulders at a distinct three-quarter angle."
+    },
+    {
+      "id": "adult-bronze-dragon",
+      "file": "portraits/adult-bronze-dragon.webp",
+      "subject": "An original interpretation of a adult bronze dragon: a powerful mature individual with a dominant stance and sweeping wings. Emphasize ridged metallic bronze scales with subtle sea-green patina. It occupies windswept coastal cliffs; use bronze, sea green and slate. Compose its readable head and shoulders at a distinct three-quarter angle."
+    },
+    {
+      "id": "ancient-bronze-dragon",
+      "file": "portraits/ancient-bronze-dragon.webp",
+      "subject": "An original interpretation of a ancient bronze dragon: a colossal venerable individual, with time-worn plates, old scars and an immense head and neck filling the portrait. Emphasize ridged metallic bronze scales with subtle sea-green patina. It occupies windswept coastal cliffs; use bronze, sea green and slate. Compose its readable head and shoulders at a distinct three-quarter angle."
+    },
+    {
+      "id": "bugbear-stalker",
+      "file": "portraits/bugbear-stalker.webp",
+      "subject": "A tall shaggy goblinoid stalker with pointed ears, heavy brow and a flattened bear-like nose. Deep brown fur, patched marsh-green hood, a hunting blade low in one hand. He leans silently past wet reeds in an alder bog at dusk."
+    },
+    {
+      "id": "bulette",
+      "file": "portraits/bulette.webp",
+      "subject": "An armored land shark with a wedge-shaped head, massive digging claws, slate-blue plates and a prominent dorsal fin. It bursts halfway out of dry ground in a rocky prairie, with small tumbling stones and tawny dust framing its silhouette."
+    },
+    {
+      "id": "centaur-trooper",
+      "file": "portraits/centaur-trooper.webp",
+      "subject": "A disciplined centaur with a chestnut horse body, braided auburn human hair, simple bronze cuirass and a long spear. Three-quarter portrait showing the junction of torso and horse shoulders, windblown clover slopes and bright dawn."
+    },
+    {
+      "id": "chain-devil",
+      "file": "portraits/chain-devil.webp",
+      "subject": "A gaunt gray-skinned fiend draped in heavy, worn chains whose ends rise like those of living serpents. The stern face peers through sparse mist in a decrepit ironworks, dim warm reflections on the chains, clear silhouette, no gore."
+    },
+    {
+      "id": "chimera",
+      "file": "portraits/chimera.webp",
+      "subject": "A muscular lion-bodied chimera with a lion head in front, a horned dark goat head on one side and a scaled red dragon head on the other, plus two leathery wings. Three heads clearly separate in an open mountain ravine with warm late sun."
+    },
+    {
+      "id": "chuul",
+      "file": "portraits/chuul.webp",
+      "subject": "A massive rust-brown subterranean crustacean with two giant pincers, knobby armor and a cluster of small pinkish oral tentacles. It emerges from brackish water in a pale slate sea cave, light catching the armored claw edges."
+    },
+    {
+      "id": "clay-golem",
+      "file": "portraits/clay-golem.webp",
+      "subject": "A hulking humanoid golem sculpted from unfired ochre clay with wet fingerprints, slight drying cracks and thick unadorned arms. It stands in a ruined potter's workshop under diffuse sun, soot-dark walls behind its broad silhouette."
+    },
+    {
+      "id": "cloaker",
+      "file": "portraits/cloaker.webp",
+      "subject": "An original interpretation of the fantasy creature Cloaker (Large Aberration, Chaotic Neutral). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a sunken marble cistern. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "cloud-giant",
+      "file": "portraits/cloud-giant.webp",
+      "subject": "An original interpretation of the fantasy creature Cloud Giant (Huge Giant, Neutral). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a cliff overlook with distant hills. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "commoner",
+      "file": "portraits/commoner.webp",
+      "subject": "An original interpretation of the fantasy creature Commoner (Medium or Small Humanoid, Neutral). Show the recognizable anatomy, equipment if applicable, and typical posture of this specific creature in a weathered stone courtyard in diffused daylight. Use a distinctive silhouette and a natural pose. Keep its face or defining shape easy to read at thumbnail size."
+    },
+    {
+      "id": "copper-dragon-wyrmling",
+      "file": "portraits/copper-dragon-wyrmling.webp",
+      "subject": "An original interpretation of a copper dragon wyrmling: a compact juvenile with small horns, oversized eyes and a curious lifted head. Emphasize warm copper scales and long swept head ridges. It occupies a terraced badlands ravine; use copper and red clay. Compose its readable head and shoulders at a distinct three-quarter angle."
+    },
+    {
+      "id": "young-copper-dragon",
+      "file": "portraits/young-copper-dragon.webp",
+      "subject": "An original interpretation of a young copper dragon: a lean adolescent with a watchful profile and half-open wings. Emphasize warm copper scales and long swept head ridges. It occupies a terraced badlands ravine; use copper and red clay. Compose its readable head and shoulders at a distinct three-quarter angle."
+    },
+    {
+      "id": "adult-copper-dragon",
+      "file": "portraits/adult-copper-dragon.webp",
+      "subject": "An original interpretation of a adult copper dragon: a powerful mature individual with a dominant stance and sweeping wings. Emphasize warm copper scales and long swept head ridges. It occupies a terraced badlands ravine; use copper and red clay. Compose its readable head and shoulders at a distinct three-quarter angle."
     }
   ],
   "license": "MIT"

@@ -36,11 +36,12 @@ test("every portrait has its own documented prompt and a reusable edition-indepe
     await readFile(resolve(root, "portraits/manifest.json"), "utf8"),
   );
   const ids = manifest.portraits.map((entry: { id: string }) => entry.id);
-  assert.equal(ids.length, 35);
-  assert.equal(new Set(ids).size, 35);
+  assert.equal(new Set(ids).size, ids.length);
   for (const entry of manifest.portraits) {
     assert.ok(entry.subject.length > 50);
     assert.equal(entry.file, `portraits/${entry.id}.webp`);
+    const data = await readFile(resolve(root, entry.file));
+    assert.equal(data.subarray(8, 12).toString(), "WEBP");
   }
 });
 

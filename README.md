@@ -9,7 +9,7 @@ Each collection has its own folder, version, coverage and sources. Portraits hav
 | Folder                                            | Contents                                                                           | Status  |
 | ------------------------------------------------- | ---------------------------------------------------------------------------------- | ------- |
 | [DND-2014-Starter.json](packages/DND-2014-Starter.json) | Standalone import pack: 33 SRD 5.1 + 2 homebrew creatures, with bilingual Italian and English names and descriptions, English stat blocks, CR and portraits | Ready |
-| [SRD-2024.json](packages/SRD-2024.json) | All 330 SRD 5.2.1 creatures, bilingual names and descriptions, English stat blocks and 31 original portraits | Ready |
+| [SRD-2024.json](packages/SRD-2024.json) | All 330 SRD 5.2.1 creatures, bilingual names and descriptions, English stat blocks and original portraits | Ready |
 
 The 2014 starter is **not the full SRD or the 2024 catalog**. Pixie and Bullywug have explicitly marked original homebrew statistics and estimated CR. Stat-block text is in English; names are provided in Italian and English.
 
