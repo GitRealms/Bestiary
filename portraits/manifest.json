@@ -1671,6 +1671,53 @@
       "id": "weasel",
       "file": "portraits/weasel.webp",
       "subject": "A small inquisitive white-bellied reddish weasel standing on its hind legs beside grass stems and droplets, watching just past the viewer. Tight low-level bright close-up in a forest clearing. No large objects and no bridge."
+    },
+    {
+      "id": "iconic-prism-warden",
+      "file": "portraits/iconic-prism-warden.webp",
+      "subject": "An original Prism Warden construct, a floating openwork polyhedron of weathered brass ribs carrying several broad asymmetric plates of translucent smoky crystal, each plate catching a different muted spectral reflection. Its recognizable shape is a hollow rotating geometric lattice, with a bright triangular ceramic spindle at its center, no eyes or face. The construct hovers in a circular abandoned mountain observatory, with an old brass star instrument far in the background. Strong square silhouette, cool nocturnal tones with subtle copper highlights, crisp hand-painted material textures."
+    },
+    {
+      "id": "iconic-dream-herald",
+      "file": "portraits/iconic-dream-herald.webp",
+      "subject": "An original Dream Herald, a softly eerie upright moth fey made of ash-gray velvet and pale lavender fur. It has a small tapered moth head, two long feathered antennae, and broad dusty moth wings, each decorated with flowing dark streaks like the motion of a pen, abstract patterns with no legible letters. It drifts through an open window into a dim room at night, with sheer curtains, violet light and air full of a few tiny silver motes. One moth creature and distinct delicate silhouette, no human face or clothes."
+    },
+    {
+      "id": "iconic-mist-prowler",
+      "file": "portraits/iconic-mist-prowler.webp",
+      "subject": "An original Mist Prowler, a long-legged lean wild canid with a narrow triangular head, pointed dark ears, pale gray-green fur and exactly three loose flowing tails. All three tails are distinguishable against the low white fog behind it. The alert creature steps sideways over a shallow salt marsh in low twilight, its head turned toward the viewer. Faded reed beds, dark water, and quiet lilac and cool gray-green tones. One animal, no hooves, no extra legs, no magic glow."
+    },
+    {
+      "id": "iconic-faultback",
+      "file": "portraits/iconic-faultback.webp",
+      "subject": "An original Faultback, a broad rock-burrowing crab with a layered carapace of dark slate plates, tiny cool-green eyes, six visibly jointed walking legs and two sturdy crescent pincers. One claw strikes fractured bedrock, sending a small fan of dust through an underground fault split. Cool graphite, blue-gray layers and subtle copper mineral glints. One crustacean with a wide, low rock-like silhouette, detailed mineral surfaces, no eyes on tentacles or extra heads."
+    },
+    {
+      "id": "iconic-crypt-scavenger",
+      "file": "portraits/iconic-crypt-scavenger.webp",
+      "subject": "An original Crypt Scavenger, a pale segmented terrestrial isopod about the length of a wooden bench. Its rounded ivory shell plates resemble old glazed ceramic, with tiny charcoal eyes, two long curved antennae, and several small feet under its belly. It works beside an amber resin seal in a cracked earthen niche, with some melted candle wax and decayed leather scraps visible. Warm amber near the seal, quiet slate-gray crypt backdrop, low side view, one isopod, no skulls, no gore."
+    },
+    {
+      "id": "iconic-memory-ooze",
+      "file": "portraits/iconic-memory-ooze.webp",
+      "subject": "An original Memory Ooze made of translucent pale aquamarine gel that has collected a few small personal objects: a brass key, a faded blue ribbon, a cracked porcelain button. Each object floats inside it as if trapped in a clear bead of water. Its asymmetric low mound and gentle shivering folds rest on the flooded floor of an abandoned archive. Cool reflected lantern light and dark stone. Show one face-less ooze with absolutely no humanoid figures, mouths, eyes, or writing. Medium three-quarter view, strong distinct silhouette."
+    },
+    {
+      "id": "iconic-echo-sentinel",
+      "file": "portraits/iconic-echo-sentinel.webp",
+      "subject": "An original Echo Sentinel, a massive slate-gray cave salamander with an elegant raked fluted crest shaped like shallow overlapping slate plates and long splayed toes that cling to the ceiling. It hangs upside down over a deep quiet cavern, gripping a dark ledge with both broad front feet and curling its heavy tail behind it. The entire salamander head, crest and part of the belly read clearly against soft icy blue mineral reflections far below. No weapons, no hooks, no people, no text."
+    },
+    {
+      "id": "iconic-lantern-mat",
+      "file": "portraits/iconic-lantern-mat.webp",
+      "subject": "An original fungal colony creature shaped like a low walking mound on four braided mycelium stalks, a broad overlapping crown of pale oyster mushrooms, behind them one small amber lantern-like bioluminescent chamber formed naturally in the fungus, no human face. On a dark wet cave shelf above shallow clear water, muted sepia and amber.",
+      "prompt": "Square hand-painted dark fantasy tabletop RPG bestiary portrait, visible painterly brushwork, naturalistic material, late 1990s CRPG fantasy illustration, single original creature with clear silhouette, entire creature visible and margin on every side, contextual environment, no labels frame text watermark. An original fungal colony creature shaped like a low walking mound on four braided mycelium stalks, a broad overlapping crown of pale oyster mushrooms, behind them one small amber lantern-like bioluminescent chamber formed naturally in the fungus, no human face. On a dark wet cave shelf above shallow clear water, muted sepia and amber."
+    },
+    {
+      "id": "iconic-cistern-bellguard",
+      "file": "portraits/iconic-cistern-bellguard.webp",
+      "subject": "An original animated suit of empty green-patinated bronze scale armor floating upright in a dry underground cistern. No head, black open neck, two small floating silver bells suspended where the head would be, strips of faded teal cloth, trailing broken bronze links, cool blue light from water reflections, no body visible inside armor.",
+      "prompt": "Square hand-painted dark fantasy tabletop RPG bestiary portrait, visible painterly brushwork, naturalistic material, late 1990s CRPG fantasy illustration, single original creature with clear silhouette, entire creature visible and margin on every side, contextual environment, no labels frame text watermark. An original animated suit of empty green-patinated bronze scale armor floating upright in a dry underground cistern. No head, black open neck, two small floating silver bells suspended where the head would be, strips of faded teal cloth, trailing broken bronze links, cool blue light from water reflections, no body visible inside armor."
     }
   ],
   "license": "MIT"

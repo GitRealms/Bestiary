@@ -1,0 +1,16 @@
+{
+  "id": "DND-Iconic",
+  "name": "D&D Iconic",
+  "system": "D&D",
+  "edition": "2024",
+  "version": "0.4.0",
+  "status": "ready",
+  "coverage": {
+    "total": 44,
+    "target": 44,
+    "illustrated": 9
+  },
+  "licenses": [
+    "MIT"
+  ]
+}
