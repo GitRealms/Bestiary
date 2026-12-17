@@ -1,35 +1,39 @@
 # Database D&D per GitRealms
 
-Archivio di creature, ritratti e oggetti, separato dal [software GitRealms](https://github.com/GitRealms/Git-Realms) e dalle campagne personali.
+**409 schede di creature e 520 voci di oggetti con prezzi** per [GitRealms](https://github.com/GitRealms/Git-Realms). Puoi scaricare i cataloghi separati oppure generare un unico JSON utilizzabile offline. [English instructions](README.md).
 
-## Importazione
+## Download
 
-Scarica [SRD-2024.json](packages/SRD-2024.json), [DND-2014-Starter.json](packages/DND-2014-Starter.json) o [DND-Iconic.json](packages/DND-Iconic.json). In GitRealms scegli **Database → Carica → Importa database JSON** e seleziona il file in `packages/`. I pacchetti funzionano offline dopo l’importazione e includono gli eventuali ritratti.
+Apri il JSON su GitHub e scegli **Download raw file**.
 
-**+ → Creatura** permette di scegliere dal bestiario oppure creare una creatura solo sulla mappa. **Database → Creature** modifica l’archivio personale nel browser. Esporta il tuo JSON per conservarne un backup. Importare aggiorna le voci con lo stesso ID; non aggiorna le creature già piazzate nelle campagne.
+| Catalogo | Copertura |
+| --- | --- |
+| [Creature SRD 2024](packages/SRD-2024.json) | 330 creature dell’SRD 5.2.1, con nomi e descrizioni IT/EN, statistiche in inglese e ritratti originali. |
+| [D&D Iconic](packages/DND-Iconic.json) | 44 schede, tra cui Beholder, Mind Flayer, Drow e Modron. I classici rimandano alla fonte ufficiale e distinguono le schede rapide homebrew dalle sintesi delle regole pubbliche. L’[indice della collezione](collections/DND-Iconic/README.md) riporta fonti e copertura dei ritratti. |
+| [Base D&D 2014](packages/DND-2014-Starter.json) | 35 creature illustrate, di cui 33 dall’SRD 5.1 e due homebrew originali. |
+| [Oggetti SRD 2024](packages/SRD-2024-Items.json) | 204 voci di equipaggiamento, 274 altri oggetti magici, 32 pozioni e 10 pergamene. I prezzi sono riportati in GP, SP o CP. |
 
-## Catalogo oggetti 2024
+## Importazione in GitRealms
 
-[SRD-2024-Items.json](packages/SRD-2024-Items.json) contiene equipaggiamento, oggetti magici, pozioni e pergamene dell’SRD 5.2.1, con nomi inglesi e prezzi in GP, SP o CP. Il campo `pricing` distingue il prezzo tabellare dai valori calcolati per rarità, consumabili e pergamene. Dove il tipo di arma o armatura è variabile, il valore riportato va sommato al prezzo dell’oggetto base.
+1. In GitRealms 0.4.0 o successivo, scegli **Database → Carica → Importa database JSON** e seleziona un catalogo o il file unificato.
+2. Usa **Database → Creature** per filtrare per collezione e GS, oppure **+ → Creatura** per piazzare un modello sulla mappa.
+3. Usa **Database → Catalogo oggetti** per consultare equipaggiamento e oggetti magici per categoria. Il campo `pricing` indica come è determinato il prezzo. Per armi e armature magiche che richiedono un oggetto base, somma il suo prezzo al valore della magia.
 
-Per ottenere un singolo JSON con tutte le collezioni e il catalogo oggetti, esegui `npm run build` e poi `node tools/export-database.mjs > DND-Database.json`. In GitRealms usa **Database → Carica → Importa database JSON**. La vista **Catalogo oggetti** separa equipaggiamento e oggetti magici. L’equipaggiamento è filtrabile per armi, armature e scudi, strumenti, materiale da avventura, munizioni, focus, cavalcature, veicoli e finimenti. Gli oggetti magici seguono le nove categorie delle Basic Rules 2024, comprese pozioni e pergamene. Nella vista creature puoi filtrare anche per GS.
+L’importazione aggiorna i modelli con lo stesso ID. Ogni creatura già piazzata in campagna conserva PF, ritratto e appunti propri.
 
-## Copertura
+## Generare il database unificato
 
-La base 2014 contiene **35 creature**: 33 SRD 5.1 e 2 homebrew originali (Pixie e Bullywug), tutte con statistiche, GS e ritratto. Nomi e descrizioni in italiano e inglese. Testi delle statistiche in inglese. Non è il bestiario completo. Lupo crudele e Gargoyle sono inclusi oltre alla lista iniziale.
-
-Il catalogo **2024** contiene **330 creature SRD 5.2.1**, con nomi e descrizioni ufficiali in italiano e inglese, statistiche in inglese e ritratti originali. Usa il filtro per collezione nel bestiario per scegliere l’edizione.
-
-**D&D Iconic** raccoglie i classici di D&D con profili rapidi e fonti ufficiali, insieme alle creature homebrew originali GitRealms.
-
-## Contributi
-
-`collections/` contiene una cartella per collection, ciascuna con metadati, dati sorgente, copertura e fonti. La base 2014 resta disponibile come pacchetto autonomo in `packages/DND-2014-Starter.json`; la [collezione 2024](collections/SRD-2024/) include i dati sorgente e le istruzioni per rigenerarli. `portraits/` contiene immagini WebP e manifest con identità e prompt. I ritratti non dipendono dall’edizione: un nuovo catalogo può riutilizzare lo stesso `portraitId`. Gli ID delle creature restano stabili e diversi tra edizioni. Non inserire informazioni private delle campagne.
-
-Per verificare il pacchetto Starter conservato e costruire eventuali collection pronte, con Node.js 24 o successivo:
+Dalla radice del repository, con Node.js 24 o successivo:
 
 ```sh
 npm run check
+node tools/export-database.mjs > DND-Database.json
 ```
 
-Non ci sono dipendenze da installare. Fonti e licenze sono in [LICENSE.md](LICENSE.md).
+Importa il file generato per caricare insieme le collezioni di creature e il catalogo oggetti. I pacchetti creature incorporano i ritratti disponibili. Dopo l’importazione funzionano offline.
+
+`collections/` contiene sorgenti e copertura delle creature. `packages/` contiene i cataloghi portabili. `portraits/` contiene i ritratti e il manifest con i prompt. La [collezione SRD 2024](collections/SRD-2024/) documenta la rigenerazione dei dati.
+
+## Fonti e licenze
+
+I dati SRD sono CC BY 4.0. Testi homebrew originali GitRealms, strumenti e ritratti generati sono MIT. Per le attribuzioni consulta [LICENSE.md](LICENSE.md).
