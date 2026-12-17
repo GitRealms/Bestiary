@@ -3,12 +3,12 @@
   "name": "D&D Iconic",
   "system": "D&D",
   "edition": "2024",
-  "version": "0.4.0",
+  "version": "0.4.2",
   "status": "ready",
   "coverage": {
     "total": 44,
     "target": 44,
-    "illustrated": 9
+    "illustrated": 44
   },
   "licenses": [
     "MIT"

@@ -30,9 +30,9 @@ npm run check
 node tools/export-database.mjs > DND-Database.json
 ```
 
-Import the resulting file to load all creature collections and the item catalog together. Exported creature packages embed their available portraits. Downloaded JSON works offline after import.
+Import the resulting file to load all creature collections and the item catalog together. Creature and item packages embed the artwork available for each entry. Downloaded JSON works offline after import.
 
-The `collections/` directory holds creature sources and coverage. The `packages/` directory holds portable catalogs. Shared images and their prompts live in `portraits/`. See the [SRD 2024 collection](collections/SRD-2024/) for source regeneration.
+The `collections/` directory holds creature sources and coverage. The `packages/` directory holds portable catalogs. Shared images and their prompts live in `portraits/`. Item images are indexed by item ID in `portraits/manifest.json`; visually identical variants can share an image. See the [SRD 2024 collection](collections/SRD-2024/) for source regeneration.
 
 ## Sources and licenses
 

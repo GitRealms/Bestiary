@@ -30,9 +30,9 @@ npm run check
 node tools/export-database.mjs > DND-Database.json
 ```
 
-Importa il file generato per caricare insieme le collezioni di creature e il catalogo oggetti. I pacchetti creature incorporano i ritratti disponibili. Dopo l’importazione funzionano offline.
+Importa il file generato per caricare insieme le collezioni di creature e il catalogo oggetti. I pacchetti di creature e oggetti incorporano le immagini disponibili. Dopo l’importazione funzionano offline.
 
-`collections/` contiene sorgenti e copertura delle creature. `packages/` contiene i cataloghi portabili. `portraits/` contiene i ritratti e il manifest con i prompt. La [collezione SRD 2024](collections/SRD-2024/) documenta la rigenerazione dei dati.
+`collections/` contiene sorgenti e copertura delle creature. `packages/` contiene i cataloghi portabili. `portraits/` contiene le immagini e il manifest con i prompt. Le icone sono associate all’ID dell’oggetto; varianti visivamente identiche possono condividere la stessa icona. La [collezione SRD 2024](collections/SRD-2024/) documenta la rigenerazione dei dati.
 
 ## Fonti e licenze
 

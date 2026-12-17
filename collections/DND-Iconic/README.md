@@ -64,6 +64,6 @@ Le statistiche delle creature originali sono in inglese. I GS sono stime da veri
 
 In GitRealms, carica [DND-Iconic.json](../../packages/DND-Iconic.json) da **Database → Carica → Importa database JSON**. Il filtro **Collection** permette di consultare D&D Iconic insieme agli altri cataloghi o da sola.
 
-9 schede includono un ritratto originale. Le schede si possono cercare e piazzare in GitRealms. Per illustrare una nuova scheda, registra il WebP e il suo prompt nel manifest condiviso, collega il `portraitId` in `creatures.json` e rigenera il pacchetto con `npm run build`.
+44 schede includono un ritratto originale. Le schede si possono cercare e piazzare in GitRealms. Per illustrare una nuova scheda, registra il WebP e il suo prompt nel manifest condiviso, collega il `portraitId` in `creatures.json` e rigenera il pacchetto con `npm run build`.
 
 Lo spunto dell’Oblex ha portato alla **Melma dei ricordi**, che raccoglie oggetti e ne riproduce brevi echi sensoriali.
