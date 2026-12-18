@@ -1,4 +1,5 @@
-import { readFile } from "node:fs/promises";
+import { readFile, writeFile } from "node:fs/promises";
+import { deities } from "./deities.mjs";
 
 const readPackage = async (id) =>
   JSON.parse(await readFile(new URL(`../packages/${id}.json`, import.meta.url), "utf8"));
@@ -41,10 +42,13 @@ const spellEntries = (await Promise.all(spellSources.map(async ([edition, suffix
 }))).flat();
 const spells = { format: "gitrealms-spells", version: 1, name, entries: spellEntries };
 
-process.stdout.write(JSON.stringify({
+const database = {
   format: "gitrealms-database",
   version: 1,
   bestiary,
   items,
   spells,
-}) + "\n");
+  deities,
+};
+await writeFile(new URL("../packages/DND-Database.json", import.meta.url), JSON.stringify(database) + "\n");
+process.stdout.write(JSON.stringify(database) + "\n");
