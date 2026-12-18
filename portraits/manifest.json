@@ -4164,6 +4164,816 @@
       "file": "portraits/items/magic-winged-boots.webp",
       "subject": "Original square dark fantasy tabletop RPG inventory icon. One item or one matching set only, fully in frame against matte charcoal slate with ample margins. Naturalistic painterly fabric and controlled side light; crisp silhouette at 64px. No writing, labels, mannequin, person, border, watermark or interface. A matching pair of agile golden-brown high boots, each with a little cream feathered wing attached visibly at the heel, clearly recognizable magical travel footwear.",
       "prompt": "Original square dark fantasy tabletop RPG inventory icon. One item or one matching set only, fully in frame against matte charcoal slate with ample margins. Naturalistic painterly fabric and controlled side light; crisp silhouette at 64px. No writing, labels, mannequin, person, border, watermark or interface. A matching pair of agile golden-brown high boots, each with a little cream feathered wing attached visibly at the heel, clearly recognizable magical travel footwear."
+    },
+    {
+      "id": "magic-bag-of-tricks",
+      "file": "portraits/items/magic-bag-of-tricks.webp",
+      "subject": "Bag of Tricks",
+      "prompt": "Original square fantasy tabletop RPG inventory icon. A squat gray suede drawstring pouch with round tufts of soft gray fur visible near its opening. Centered against charcoal slate in a naturalistic hand-painted style."
+    },
+    {
+      "id": "magic-bead-of-force",
+      "file": "portraits/items/magic-bead-of-force.webp",
+      "subject": "Bead of Force",
+      "prompt": "Original square fantasy tabletop RPG inventory icon. A small polished charcoal bead with fine blue refractive light. Centered against charcoal slate in a naturalistic hand-painted style."
+    },
+    {
+      "id": "magic-bead-of-nourishment",
+      "file": "portraits/items/magic-bead-of-nourishment.webp",
+      "subject": "Bead of Nourishment",
+      "prompt": "Original square fantasy tabletop RPG inventory icon. A tiny matte golden honey-colored bead with a warm glint. Centered against charcoal slate in a naturalistic hand-painted style."
+    },
+    {
+      "id": "magic-belt-of-dwarvenkind",
+      "file": "portraits/items/magic-belt-of-dwarvenkind.webp",
+      "subject": "Belt of Dwarvenkind",
+      "prompt": "Original square fantasy tabletop RPG inventory icon. A chestnut leather belt with geometric bronze mountain buckle and garnets. Centered against charcoal slate in a naturalistic hand-painted style."
+    },
+    {
+      "id": "magic-belt-of-giant-strength-cloud",
+      "file": "portraits/items/magic-belt-of-giant-strength-cloud.webp",
+      "subject": "Belt of Giant Strength (Cloud)",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Belt of Giant Strength (Cloud). Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-belt-of-giant-strength-fire",
+      "file": "portraits/items/magic-belt-of-giant-strength-fire.webp",
+      "subject": "Belt of Giant Strength (Fire)",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Belt of Giant Strength (Fire). Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-belt-of-giant-strength-frost",
+      "file": "portraits/items/magic-belt-of-giant-strength-frost.webp",
+      "subject": "Belt of Giant Strength (Frost)",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Belt of Giant Strength (Frost). Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-belt-of-giant-strength-stone",
+      "file": "portraits/items/magic-belt-of-giant-strength-stone.webp",
+      "subject": "Belt of Giant Strength (Stone)",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Belt of Giant Strength (Stone). Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-belt-of-giant-strength-storm",
+      "file": "portraits/items/magic-belt-of-giant-strength-storm.webp",
+      "subject": "Belt of Giant Strength (Storm)",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Belt of Giant Strength (Storm). Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-bowl-of-commanding-water-elementals",
+      "file": "portraits/items/magic-bowl-of-commanding-water-elementals.webp",
+      "subject": "Bowl of Commanding Water Elementals",
+      "prompt": "Original square fantasy tabletop RPG inventory icon. An antique glazed bowl with a spiral of water. Centered against charcoal slate in a naturalistic hand-painted style."
+    },
+    {
+      "id": "magic-bracers-of-archery",
+      "file": "portraits/items/magic-bracers-of-archery.webp",
+      "subject": "Bracers of Archery",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Bracers of Archery. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-brazier-of-commanding-fire-elementals",
+      "file": "portraits/items/magic-brazier-of-commanding-fire-elementals.webp",
+      "subject": "Brazier of Commanding Fire Elementals",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Brazier of Commanding Fire Elementals. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-brooch-of-shielding",
+      "file": "portraits/items/magic-brooch-of-shielding.webp",
+      "subject": "Brooch of Shielding",
+      "prompt": "Original square fantasy tabletop RPG inventory icon. An antique silver oval brooch engraved with a shield and a blue-gray stone. Centered against charcoal slate in a naturalistic hand-painted style."
+    },
+    {
+      "id": "magic-broom-of-flying",
+      "file": "portraits/items/magic-broom-of-flying.webp",
+      "subject": "Broom of Flying",
+      "prompt": "Original square fantasy tabletop RPG inventory icon. A medieval ash-wood broom with straw bristles and brass ties. Centered against charcoal slate in a naturalistic hand-painted style."
+    },
+    {
+      "id": "magic-candle-of-invocation",
+      "file": "portraits/items/magic-candle-of-invocation.webp",
+      "subject": "Candle of Invocation",
+      "prompt": "Original square fantasy tabletop RPG inventory icon. An ivory candle in a small gold stand with a softly glowing flame. Centered against charcoal slate in a naturalistic hand-painted style."
+    },
+    {
+      "id": "magic-cape-of-the-mountebank",
+      "file": "portraits/items/magic-cape-of-the-mountebank.webp",
+      "subject": "Cape of the Mountebank",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Cape of the Mountebank. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-carpet-of-flying",
+      "file": "portraits/items/magic-carpet-of-flying.webp",
+      "subject": "Carpet of Flying",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Carpet of Flying. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-censer-of-controlling-air-elementals",
+      "file": "portraits/items/magic-censer-of-controlling-air-elementals.webp",
+      "subject": "Censer of Controlling Air Elementals",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Censer of Controlling Air Elementals. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-circlet-of-blasting",
+      "file": "portraits/items/magic-circlet-of-blasting.webp",
+      "subject": "Circlet of Blasting",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Circlet of Blasting. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-cloak-of-arachnida",
+      "file": "portraits/items/magic-cloak-of-arachnida.webp",
+      "subject": "Cloak of Arachnida",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Cloak of Arachnida. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-cloak-of-displacement",
+      "file": "portraits/items/magic-cloak-of-displacement.webp",
+      "subject": "Cloak of Displacement",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Cloak of Displacement. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-cloak-of-elvenkind",
+      "file": "portraits/items/magic-cloak-of-elvenkind.webp",
+      "subject": "Cloak of Elvenkind",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Cloak of Elvenkind. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-cloak-of-invisibility",
+      "file": "portraits/items/magic-cloak-of-invisibility.webp",
+      "subject": "Cloak of Invisibility",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Cloak of Invisibility. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-cloak-of-the-bat",
+      "file": "portraits/items/magic-cloak-of-the-bat.webp",
+      "subject": "Cloak of the Bat",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Cloak of the Bat. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-cloak-of-the-manta-ray",
+      "file": "portraits/items/magic-cloak-of-the-manta-ray.webp",
+      "subject": "Cloak of the Manta Ray",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Cloak of the Manta Ray. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-cube-of-force",
+      "file": "portraits/items/magic-cube-of-force.webp",
+      "subject": "Cube of Force",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A compact bright silver cube with small individual circular inlays and a soft light blue edge."
+    },
+    {
+      "id": "magic-cubic-gate",
+      "file": "portraits/items/magic-cubic-gate.webp",
+      "subject": "Cubic Gate",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A heavy dark stone cube with six distinctly colored ornamental mineral inlays across its visible sides."
+    },
+    {
+      "id": "magic-dust-of-disappearance",
+      "file": "portraits/items/magic-dust-of-disappearance.webp",
+      "subject": "Dust of Disappearance",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Dust of Disappearance. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-dust-of-sneezing-and-choking",
+      "file": "portraits/items/magic-dust-of-sneezing-and-choking.webp",
+      "subject": "Dust of Sneezing and Choking",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Dust of Sneezing and Choking. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-eversmoking-bottle",
+      "file": "portraits/items/magic-eversmoking-bottle.webp",
+      "subject": "Eversmoking Bottle",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Eversmoking Bottle. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-folding-boat",
+      "file": "portraits/items/magic-folding-boat.webp",
+      "subject": "Folding Boat",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A miniature folded wooden box formed from the lap joints of a tiny clinker-built rowing boat."
+    },
+    {
+      "id": "magic-gem-of-brightness",
+      "file": "portraits/items/magic-gem-of-brightness.webp",
+      "subject": "Gem of Brightness",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Gem of Brightness. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-gem-of-seeing",
+      "file": "portraits/items/magic-gem-of-seeing.webp",
+      "subject": "Gem of Seeing",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Gem of Seeing. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-gloves-of-missile-snaring",
+      "file": "portraits/items/magic-gloves-of-missile-snaring.webp",
+      "subject": "Gloves of Missile Snaring",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Gloves of Missile Snaring. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-belt-of-giant-strength-hill",
+      "file": "portraits/items/magic-belt-of-giant-strength-hill.webp",
+      "subject": "Belt of Giant Strength (Hill)",
+      "prompt": "Original square dark fantasy inventory illustration. A single rugged chestnut leather belt with a wide weathered oxidized bronze buckle and a smooth smoky earth-brown jasper inset, coiled once. Fully visible, centered, ample margins, matte charcoal slate background, naturalistic hand-painted materials, crisp at 64px. No writing, labels, people, border, watermark, or interface."
+    },
+    {
+      "id": "magic-chime-of-opening",
+      "file": "portraits/items/magic-chime-of-opening.webp",
+      "subject": "Chime of Opening",
+      "prompt": "Original square dark fantasy inventory illustration. A single hollow silver metal tube about a foot long, lying diagonally on slate, etched with fine keyhole-shaped decorations, one open end easily visible. One simple tube, no cluster of dangling chimes. Fully visible, centered, ample margins, matte charcoal slate background, naturalistic hand-painted materials, crisp at 64px. No writing, labels, people, border, watermark, or interface."
+    },
+    {
+      "id": "magic-deck-of-illusions",
+      "file": "portraits/items/magic-deck-of-illusions.webp",
+      "subject": "Deck of Illusions",
+      "prompt": "Original square dark fantasy inventory illustration. A tidy small stack of antique illustrated playing cards with two or three cards fanned over the stack, patterned bronze backs, one vivid tiny illusion glimmer of theatrical mist curling up from the top illustrated card, no visible text. Fully visible, centered, ample margins, matte charcoal slate background, naturalistic hand-painted materials, crisp at 64px. No writing, labels, people, border, watermark, or interface."
+    },
+    {
+      "id": "magic-dimensional-shackles",
+      "file": "portraits/items/magic-dimensional-shackles.webp",
+      "subject": "Dimensional Shackles",
+      "prompt": "Original square dark fantasy inventory illustration. A pair of unlocked ornate iron fantasy wrist cuffs on dark slate, two open bands joined by a short link, quiet low violet dimensional shimmer at the hinges, never worn. Fully visible, centered, ample margins, matte charcoal slate background, naturalistic hand-painted materials, crisp at 64px. No writing, labels, people, border, watermark, or interface."
+    },
+    {
+      "id": "magic-dragon-orb",
+      "file": "portraits/items/magic-dragon-orb.webp",
+      "subject": "Dragon Orb",
+      "prompt": "Original square dark fantasy inventory illustration. An ancient clear etched crystal orb, swirls of jade mist faintly resembling a dragon inside, naturally lit with ample space, no separate creature. Fully visible, centered, ample margins, matte charcoal slate background, naturalistic hand-painted materials, crisp at 64px. No writing, labels, people, border, watermark, or interface."
+    },
+    {
+      "id": "magic-dust-of-dryness",
+      "file": "portraits/items/magic-dust-of-dryness.webp",
+      "subject": "Dust of Dryness",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Dust of Dryness. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-efficient-quiver",
+      "file": "portraits/items/magic-efficient-quiver.webp",
+      "subject": "Efficient Quiver",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Efficient Quiver. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-efreeti-bottle",
+      "file": "portraits/items/magic-efreeti-bottle.webp",
+      "subject": "Efreeti Bottle",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Efreeti Bottle. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-elemental-gem",
+      "file": "portraits/items/magic-elemental-gem.webp",
+      "subject": "Elemental Gem",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Elemental Gem. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-eyes-of-charming",
+      "file": "portraits/items/magic-eyes-of-charming.webp",
+      "subject": "Eyes of Charming",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. One antique pair of round crystal spectacle lenses with a delicate rose-gold nose bridge, pale rose hue, no head."
+    },
+    {
+      "id": "magic-eyes-of-minute-seeing",
+      "file": "portraits/items/magic-eyes-of-minute-seeing.webp",
+      "subject": "Eyes of Minute Seeing",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. One pair of thick overlapping round jeweler’s magnifying lenses, bronze bridge and warm clear crystal, no head."
+    },
+    {
+      "id": "magic-eyes-of-the-eagle",
+      "file": "portraits/items/magic-eyes-of-the-eagle.webp",
+      "subject": "Eyes of the Eagle",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. One pair of elegant golden antique goggles with amber crystal lenses and feather-shaped frames, no head."
+    },
+    {
+      "id": "magic-gloves-of-swimming-and-climbing",
+      "file": "portraits/items/magic-gloves-of-swimming-and-climbing.webp",
+      "subject": "Gloves of Swimming and Climbing",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Gloves of Swimming and Climbing. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-gloves-of-thievery",
+      "file": "portraits/items/magic-gloves-of-thievery.webp",
+      "subject": "Gloves of Thievery",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Gloves of Thievery. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-handy-haversack",
+      "file": "portraits/items/magic-handy-haversack.webp",
+      "subject": "Handy Haversack",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Handy Haversack. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-hat-of-disguise",
+      "file": "portraits/items/magic-hat-of-disguise.webp",
+      "subject": "Hat of Disguise",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Hat of Disguise. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-hat-of-many-spells",
+      "file": "portraits/items/magic-hat-of-many-spells.webp",
+      "subject": "Hat of Many Spells",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Hat of Many Spells. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-headband-of-intellect",
+      "file": "portraits/items/magic-headband-of-intellect.webp",
+      "subject": "Headband of Intellect",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Headband of Intellect. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-helm-of-brilliance",
+      "file": "portraits/items/magic-helm-of-brilliance.webp",
+      "subject": "Helm of Brilliance",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Helm of Brilliance. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-helm-of-comprehending-languages",
+      "file": "portraits/items/magic-helm-of-comprehending-languages.webp",
+      "subject": "Helm of Comprehending Languages",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Helm of Comprehending Languages. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-helm-of-telepathy",
+      "file": "portraits/items/magic-helm-of-telepathy.webp",
+      "subject": "Helm of Telepathy",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Helm of Telepathy. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-helm-of-teleportation",
+      "file": "portraits/items/magic-helm-of-teleportation.webp",
+      "subject": "Helm of Teleportation",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Helm of Teleportation. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-horn-of-blasting",
+      "file": "portraits/items/magic-horn-of-blasting.webp",
+      "subject": "Horn of Blasting",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Horn of Blasting. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-horn-of-valhalla",
+      "file": "portraits/items/magic-horn-of-valhalla.webp",
+      "subject": "Horn of Valhalla",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Horn of Valhalla. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-horseshoes-of-a-zephyr",
+      "file": "portraits/items/magic-horseshoes-of-a-zephyr.webp",
+      "subject": "Horseshoes of a Zephyr",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Horseshoes of a Zephyr. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-horseshoes-of-speed",
+      "file": "portraits/items/magic-horseshoes-of-speed.webp",
+      "subject": "Horseshoes of Speed",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Horseshoes of Speed. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-instant-fortress",
+      "file": "portraits/items/magic-instant-fortress.webp",
+      "subject": "Instant Fortress",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A palm-sized, solid metal cube with miniature crenellations and fortress gates embossed on its faces."
+    },
+    {
+      "id": "magic-iron-bands",
+      "file": "portraits/items/magic-iron-bands.webp",
+      "subject": "Iron Bands",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A single grapefruit-sized sphere of interlaced dark iron ribs, copper fittings and shadowed gaps."
+    },
+    {
+      "id": "magic-iron-flask",
+      "file": "portraits/items/magic-iron-flask.webp",
+      "subject": "Iron Flask",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Iron Flask. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-lantern-of-revealing",
+      "file": "portraits/items/magic-lantern-of-revealing.webp",
+      "subject": "Lantern of Revealing",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Lantern of Revealing. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-mantle-of-spell-resistance",
+      "file": "portraits/items/magic-mantle-of-spell-resistance.webp",
+      "subject": "Mantle of Spell Resistance",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Mantle of Spell Resistance. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-manual-of-gainful-exercise",
+      "file": "portraits/items/magic-manual-of-gainful-exercise.webp",
+      "subject": "Manual of Gainful Exercise",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Manual of Gainful Exercise. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-manual-of-golems",
+      "file": "portraits/items/magic-manual-of-golems.webp",
+      "subject": "Manual of Golems",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Manual of Golems. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-manual-of-quickness-of-action",
+      "file": "portraits/items/magic-manual-of-quickness-of-action.webp",
+      "subject": "Manual of Quickness of Action",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Manual of Quickness of Action. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-marvelous-pigments",
+      "file": "portraits/items/magic-marvelous-pigments.webp",
+      "subject": "Marvelous Pigments",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A small covered ceramic painter’s palette alongside small clusters of vividly colored pots arranged as one kit."
+    },
+    {
+      "id": "magic-medallion-of-thoughts",
+      "file": "portraits/items/magic-medallion-of-thoughts.webp",
+      "subject": "Medallion of Thoughts",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Medallion of Thoughts. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-mirror-of-life-trapping",
+      "file": "portraits/items/magic-mirror-of-life-trapping.webp",
+      "subject": "Mirror of Life Trapping",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Mirror of Life Trapping. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-mysterious-deck",
+      "file": "portraits/items/magic-mysterious-deck.webp",
+      "subject": "Mysterious Deck",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Mysterious Deck. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-necklace-of-adaptation",
+      "file": "portraits/items/magic-necklace-of-adaptation.webp",
+      "subject": "Necklace of Adaptation",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Necklace of Adaptation. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-necklace-of-fireballs",
+      "file": "portraits/items/magic-necklace-of-fireballs.webp",
+      "subject": "Necklace of Fireballs",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Necklace of Fireballs. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-periapt-of-wound-closure",
+      "file": "portraits/items/magic-periapt-of-wound-closure.webp",
+      "subject": "Periapt of Wound Closure",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Periapt of Wound Closure. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-pipes-of-haunting",
+      "file": "portraits/items/magic-pipes-of-haunting.webp",
+      "subject": "Pipes of Haunting",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Pipes of Haunting. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-pipes-of-the-sewers",
+      "file": "portraits/items/magic-pipes-of-the-sewers.webp",
+      "subject": "Pipes of the Sewers",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Pipes of the Sewers. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-manual-of-bodily-health",
+      "file": "portraits/items/magic-manual-of-bodily-health.webp",
+      "subject": "Manual of Bodily Health",
+      "prompt": "One closed antique forest-green leather book, plain cover embossed only with a small gold oak leaf and a simple geometric border, brass corner protectors and clasp, thick aged paper. Book only, with no person, figure, lettering, or anatomy on the cover. Original square fantasy tabletop inventory icon, fully in frame against matte charcoal slate with ample margins, naturalistic hand-painted leather and controlled side light."
+    },
+    {
+      "id": "magic-pearl-of-power",
+      "file": "portraits/items/magic-pearl-of-power.webp",
+      "subject": "Pearl of Power",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Pearl of Power. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-periapt-of-health",
+      "file": "portraits/items/magic-periapt-of-health.webp",
+      "subject": "Periapt of Health",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Periapt of Health. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-periapt-of-proof-against-poison",
+      "file": "portraits/items/magic-periapt-of-proof-against-poison.webp",
+      "subject": "Periapt of Proof against Poison",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Periapt of Proof against Poison. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-portable-hole",
+      "file": "portraits/items/magic-portable-hole.webp",
+      "subject": "Portable Hole",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A single circular sheet of black folded cloth, one edge pulled away to reveal an impossibly dark circular aperture."
+    },
+    {
+      "id": "magic-robe-of-eyes",
+      "file": "portraits/items/magic-robe-of-eyes.webp",
+      "subject": "Robe of Eyes",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Robe of Eyes. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-robe-of-scintillating-colors",
+      "file": "portraits/items/magic-robe-of-scintillating-colors.webp",
+      "subject": "Robe of Scintillating Colors",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Robe of Scintillating Colors. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-rope-of-climbing",
+      "file": "portraits/items/magic-rope-of-climbing.webp",
+      "subject": "Rope of Climbing",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Rope of Climbing. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-rope-of-entanglement",
+      "file": "portraits/items/magic-rope-of-entanglement.webp",
+      "subject": "Rope of Entanglement",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Rope of Entanglement. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-scarab-of-protection",
+      "file": "portraits/items/magic-scarab-of-protection.webp",
+      "subject": "Scarab of Protection",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. An antique silver scarab brooch with amber-gold wings and a small restrained protective crystal."
+    },
+    {
+      "id": "magic-sending-stones",
+      "file": "portraits/items/magic-sending-stones.webp",
+      "subject": "Sending Stones",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Sending Stones. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "equipment-bolts",
+      "file": "portraits/items/equipment-bolts.webp",
+      "subject": "Bolts",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Bolts. Make its traditional medieval-fantasy form and material recognizable. "
+    },
+    {
+      "id": "magic-necklace-of-prayer-beads",
+      "file": "portraits/items/magic-necklace-of-prayer-beads.webp",
+      "subject": "Necklace of Prayer Beads",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Necklace of Prayer Beads. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-robe-of-stars",
+      "file": "portraits/items/magic-robe-of-stars.webp",
+      "subject": "Robe of Stars",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Robe of Stars. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-robe-of-the-archmagi",
+      "file": "portraits/items/magic-robe-of-the-archmagi.webp",
+      "subject": "Robe of the Archmagi",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Robe of the Archmagi. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-robe-of-useful-items",
+      "file": "portraits/items/magic-robe-of-useful-items.webp",
+      "subject": "Robe of Useful Items",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Robe of Useful Items. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-slippers-of-spider-climbing",
+      "file": "portraits/items/magic-slippers-of-spider-climbing.webp",
+      "subject": "Slippers of Spider Climbing",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Slippers of Spider Climbing. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-sovereign-glue",
+      "file": "portraits/items/magic-sovereign-glue.webp",
+      "subject": "Sovereign Glue",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Sovereign Glue. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-sphere-of-annihilation",
+      "file": "portraits/items/magic-sphere-of-annihilation.webp",
+      "subject": "Sphere of Annihilation",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A perfectly round disk of utter blackness suspended above the slate, narrowly rimmed by light distortion."
+    },
+    {
+      "id": "magic-stone-of-controlling-earth-elementals",
+      "file": "portraits/items/magic-stone-of-controlling-earth-elementals.webp",
+      "subject": "Stone of Controlling Earth Elementals",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Stone of Controlling Earth Elementals. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-stone-of-good-luck-luckstone",
+      "file": "portraits/items/magic-stone-of-good-luck-luckstone.webp",
+      "subject": "Stone of Good Luck (Luckstone)",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Stone of Good Luck (Luckstone). Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-talisman-of-pure-good",
+      "file": "portraits/items/magic-talisman-of-pure-good.webp",
+      "subject": "Talisman of Pure Good",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Talisman of Pure Good. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-talisman-of-the-sphere",
+      "file": "portraits/items/magic-talisman-of-the-sphere.webp",
+      "subject": "Talisman of the Sphere",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Talisman of the Sphere. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-talisman-of-ultimate-evil",
+      "file": "portraits/items/magic-talisman-of-ultimate-evil.webp",
+      "subject": "Talisman of Ultimate Evil",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Talisman of Ultimate Evil. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-tome-of-clear-thought",
+      "file": "portraits/items/magic-tome-of-clear-thought.webp",
+      "subject": "Tome of Clear Thought",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Tome of Clear Thought. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-tome-of-leadership-and-influence",
+      "file": "portraits/items/magic-tome-of-leadership-and-influence.webp",
+      "subject": "Tome of Leadership and Influence",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Tome of Leadership and Influence. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-tome-of-understanding",
+      "file": "portraits/items/magic-tome-of-understanding.webp",
+      "subject": "Tome of Understanding",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Tome of Understanding. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-universal-solvent",
+      "file": "portraits/items/magic-universal-solvent.webp",
+      "subject": "Universal Solvent",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Universal Solvent. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-well-of-many-worlds",
+      "file": "portraits/items/magic-well-of-many-worlds.webp",
+      "subject": "Well of Many Worlds",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A round black textile aperture laid flat with fine bands of shifting faint starlight at its inner rim."
+    },
+    {
+      "id": "magic-wings-of-flying",
+      "file": "portraits/items/magic-wings-of-flying.webp",
+      "subject": "Wings of Flying",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A matched pair of feathered gray magical wings joined by a slim shoulder harness, displayed alone."
+    },
+    {
+      "id": "equipment-arrows",
+      "file": "portraits/items/equipment-arrows.webp",
+      "subject": "Arrows",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Arrows. Make its traditional medieval-fantasy form and material recognizable. "
+    },
+    {
+      "id": "equipment-bullets-firearm",
+      "file": "portraits/items/equipment-bullets-firearm.webp",
+      "subject": "Bullets, Firearm",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Bullets, Firearm. Make its traditional medieval-fantasy form and material recognizable. "
+    },
+    {
+      "id": "equipment-bullets-sling",
+      "file": "portraits/items/equipment-bullets-sling.webp",
+      "subject": "Bullets, Sling",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Bullets, Sling. Make its traditional medieval-fantasy form and material recognizable. "
+    },
+    {
+      "id": "equipment-mace",
+      "file": "portraits/items/equipment-mace.webp",
+      "subject": "Mace",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Mace. Make its traditional medieval-fantasy form and material recognizable. "
+    },
+    {
+      "id": "magic-wind-fan",
+      "file": "portraits/items/magic-wind-fan.webp",
+      "subject": "Wind Fan",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Wind Fan. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "equipment-glaive",
+      "file": "portraits/items/equipment-glaive.webp",
+      "subject": "Glaive",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Glaive. Make its traditional medieval-fantasy form and material recognizable. "
+    },
+    {
+      "id": "equipment-greataxe",
+      "file": "portraits/items/equipment-greataxe.webp",
+      "subject": "Greataxe",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Greataxe. Make its traditional medieval-fantasy form and material recognizable. "
+    },
+    {
+      "id": "equipment-heavy-crossbow",
+      "file": "portraits/items/equipment-heavy-crossbow.webp",
+      "subject": "Heavy Crossbow",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Heavy Crossbow. Make its traditional medieval-fantasy form and material recognizable. "
+    },
+    {
+      "id": "equipment-light-hammer",
+      "file": "portraits/items/equipment-light-hammer.webp",
+      "subject": "Light Hammer",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Light Hammer. Make its traditional medieval-fantasy form and material recognizable. "
+    },
+    {
+      "id": "equipment-maul",
+      "file": "portraits/items/equipment-maul.webp",
+      "subject": "Maul",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Maul. Make its traditional medieval-fantasy form and material recognizable. "
+    },
+    {
+      "id": "equipment-morningstar",
+      "file": "portraits/items/equipment-morningstar.webp",
+      "subject": "Morningstar",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Morningstar. Make its traditional medieval-fantasy form and material recognizable. "
+    },
+    {
+      "id": "equipment-needles",
+      "file": "portraits/items/equipment-needles.webp",
+      "subject": "Needles",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Needles. Make its traditional medieval-fantasy form and material recognizable. "
+    },
+    {
+      "id": "equipment-poison-basic",
+      "file": "portraits/items/equipment-poison-basic.webp",
+      "subject": "Poison, Basic",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Poison, Basic. Make its traditional medieval-fantasy form and material recognizable. "
+    },
+    {
+      "id": "equipment-sickle",
+      "file": "portraits/items/equipment-sickle.webp",
+      "subject": "Sickle",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Sickle. Make its traditional medieval-fantasy form and material recognizable. "
+    },
+    {
+      "id": "equipment-war-pick",
+      "file": "portraits/items/equipment-war-pick.webp",
+      "subject": "War Pick",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item War Pick. Make its traditional medieval-fantasy form and material recognizable. "
+    },
+    {
+      "id": "equipment-warhammer",
+      "file": "portraits/items/equipment-warhammer.webp",
+      "subject": "Warhammer",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Warhammer. Make its traditional medieval-fantasy form and material recognizable. "
+    },
+    {
+      "id": "magic-ammunition-of-slaying",
+      "file": "portraits/items/magic-ammunition-of-slaying.webp",
+      "subject": "Ammunition of Slaying",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Ammunition of Slaying. Depict the physical object itself, with one original design detail that suggests its magical effect. "
+    },
+    {
+      "id": "magic-dragon-slayer",
+      "file": "portraits/items/magic-dragon-slayer.webp",
+      "subject": "Dragon Slayer",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Dragon Slayer. Depict the physical object itself, with one original design detail that suggests its magical effect. Use a single suitable example of its base form: Any Simple or Martial. "
+    },
+    {
+      "id": "magic-dwarven-thrower",
+      "file": "portraits/items/magic-dwarven-thrower.webp",
+      "subject": "Dwarven Thrower",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Dwarven Thrower. Depict the physical object itself, with one original design detail that suggests its magical effect. Use a single suitable example of its base form: equipment-warhammer. "
+    },
+    {
+      "id": "equipment-hand-crossbow",
+      "file": "portraits/items/equipment-hand-crossbow.webp",
+      "subject": "Hand Crossbow",
+      "prompt": "Square medieval fantasy inventory emblem, rendered as a painterly museum photograph of a single circular antiqued bronze badge on charcoal slate. On the badge is a tiny flat heraldic pictogram of a short curved arc crossing a single straight upright bar, like a medieval guild sigil. Abstract iconography only, carved into the flat surface in relief, without depicting any functional mechanism, projectile, person, or action. Consistent muted patina, full badge in frame, empty margins, no writing or letters."
+    },
+    {
+      "id": "equipment-light-crossbow",
+      "file": "portraits/items/equipment-light-crossbow.webp",
+      "subject": "Light Crossbow",
+      "prompt": "One rectangular dark maple medieval-fantasy guild token on matte charcoal slate. The token bears a minimalist old silver heraldic inlay composed of a shallow horizontal crescent crossing a long vertical line, with two small geometric dots to either side. Treat the emblem as abstract engraved inventory iconography. Naturalistic painterly wood and metal, softly lit, centered, ample margins, square framing. No writing or labels, no person, no real mechanism."
+    },
+    {
+      "id": "equipment-scimitar",
+      "file": "portraits/items/equipment-scimitar.webp",
+      "subject": "Scimitar",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Scimitar. Make its traditional medieval-fantasy form and material recognizable. "
+    },
+    {
+      "id": "equipment-spear",
+      "file": "portraits/items/equipment-spear.webp",
+      "subject": "Spear",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Spear. Make its traditional medieval-fantasy form and material recognizable. "
+    },
+    {
+      "id": "equipment-trident",
+      "file": "portraits/items/equipment-trident.webp",
+      "subject": "Trident",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Trident. Make its traditional medieval-fantasy form and material recognizable. "
+    },
+    {
+      "id": "magic-dagger-of-venom",
+      "file": "portraits/items/magic-dagger-of-venom.webp",
+      "subject": "Dagger of Venom",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Dagger of Venom. Depict the physical object itself, with one original design detail that suggests its magical effect. Use a single suitable example of its base form: equipment-dagger. "
+    },
+    {
+      "id": "magic-dancing-sword",
+      "file": "portraits/items/magic-dancing-sword.webp",
+      "subject": "Dancing Sword",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Dancing Sword. Depict the physical object itself, with one original design detail that suggests its magical effect. Use a single suitable example of its base form: Greatsword, Longsword, Rapier, Scimitar, or Shortsword. "
+    },
+    {
+      "id": "magic-defender",
+      "file": "portraits/items/magic-defender.webp",
+      "subject": "Defender",
+      "prompt": "One original square fantasy tabletop RPG inventory icon, painterly and naturalistic. One distinct item, centered and fully in frame against matte charcoal slate; ample margins, readable at 64px. No writing, interface, border, watermark. A physical inventory depiction of the D&D item Defender. Depict the physical object itself, with one original design detail that suggests its magical effect. Use a single suitable example of its base form: Any Melee Weapon. "
+    },
+    {
+      "id": "magic-berserker-axe",
+      "file": "portraits/items/magic-berserker-axe.webp",
+      "subject": "Berserker Axe",
+      "prompt": "An original painterly tabletop fantasy inventory emblem. One round shield-shaped dark bronze medallion with an abstract crimson enamel rune: a vertical line crowned by two opposing crescents and tiny gold flecks, evoking an old fantasy clan’s rage crest. This is a flat heraldic badge, presented as a miniature object, with no person or action. Charcoal slate background, ample margins, square framing, subdued naturalistic texture, no lettering or labels."
     }
   ]
 }
