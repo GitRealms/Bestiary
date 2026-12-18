@@ -1,5 +1,7 @@
 # GitRealms D&D Database
 
+Download [DND-Database.json](packages/DND-Database.json) and import it from **Database → Load**. It contains 409 creatures, 520 items and 658 spell and cantrip cards (2014 and 2024 variants) in Italian and English. Source and edition remain on each card.
+
 **409 creature profiles and 520 priced item entries** for [GitRealms](https://github.com/GitRealms/Git-Realms). Download a catalog on its own or build a single offline JSON. [Istruzioni in italiano](README.it.md).
 
 ## Download

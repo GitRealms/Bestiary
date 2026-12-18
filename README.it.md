@@ -1,5 +1,7 @@
 # Database D&D per GitRealms
 
+Scarica [DND-Database.json](packages/DND-Database.json) e importalo in **Database → Carica**. Comprende 409 creature, 520 oggetti e 658 schede di incantesimi e trucchetti (varianti 2014 e 2024), in italiano e inglese. Fonte ed edizione si conservano nelle schede.
+
 **409 schede di creature e 520 voci di oggetti con prezzi** per [GitRealms](https://github.com/GitRealms/Git-Realms). Puoi scaricare i cataloghi separati oppure generare un unico JSON utilizzabile offline. [English instructions](README.md).
 
 ## Download
