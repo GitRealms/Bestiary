@@ -46,7 +46,7 @@ waukeen|Waukeen|N|Knowledge, Trickery|Upright coin
     alignment,
     domains: domains.split(', '),
     symbol,
-    image: 'deity-forgotten-realms.svg',
+    image: 'deity-forgotten-realms.png',
     cult: `Il culto di ${name} è associato a ${domains.toLowerCase()} e usa il simbolo ${symbol.toLowerCase()}.`,
     source: 'D&D Basic Rules · Forgotten Realms',
     edition: '5e',
