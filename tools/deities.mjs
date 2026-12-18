@@ -68,6 +68,12 @@ tyr|Tyr|Norse|LN|Knowledge, War|Sword
 uller|Uller|Norse|CN|Nature|Longbow
 `.trim().split('\n').map((line) => {
   const [id, name, pantheon, alignment, domains, symbol] = line.split('|');
+  const image = {
+    Celtic: 'deity-celtic.png',
+    Greek: 'deity-greek.png',
+    Egyptian: 'deity-egyptian.png',
+    Norse: 'deity-norse.png',
+  }[pantheon];
   return {
     id: `srd51-${id}`,
     name,
@@ -75,7 +81,7 @@ uller|Uller|Norse|CN|Nature|Longbow
     alignment,
     domains: domains.split(', '),
     symbol,
-    image: 'deity-generic.svg',
+    image,
     cult: `Il culto di ${name} ruota attorno a ${domains.toLowerCase()} e usa il simbolo ${symbol.toLowerCase()}.`,
     source: 'SRD 5.1',
     edition: '5.1',
