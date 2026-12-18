@@ -1,5 +1,4 @@
 import { readFile, writeFile } from "node:fs/promises";
-import { deities } from "./deities.mjs";
 
 const readPackage = async (id) =>
   JSON.parse(await readFile(new URL(`../packages/${id}.json`, import.meta.url), "utf8"));
@@ -48,7 +47,6 @@ const database = {
   bestiary,
   items,
   spells,
-  deities,
 };
 await writeFile(new URL("../packages/DND-Database.json", import.meta.url), JSON.stringify(database) + "\n");
 process.stdout.write(JSON.stringify(database) + "\n");
